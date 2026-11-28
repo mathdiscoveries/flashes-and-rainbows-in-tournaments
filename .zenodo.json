@@ -1,0 +1,40 @@
+{
+  "title": "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9 (Lean 4 Formalization)",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization proving all 6 of 6 main results and all 9 of 9 proved paper claims (1,639 axiom-audited declarations, 14 compared headline theorems in Challenge.lean / Solution.lean, zero sorry, zero native_decide, standard axioms propext, Classical.choice, and Quot.sound only, zero external SAT/LRAT certificates): t_walk(2, 4) = t_path(2, 4) = 8, t_walk(3, 3) = t_path(3, 3) = 9, general lexicographic grid lower bound, Colour-Reduction / grid-embedding equivalence, and complete walk-good = grid-embeddable classification with exact isomorphism-class counts (43 and 107 extremal classes). AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "tournaments",
+    "Ramsey theory",
+    "edge colourings",
+    "flashes and rainbows"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/flashes-and-rainbows-in-tournaments",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00493-024-00090-7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5287/ora-yqryd5jv2",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+}

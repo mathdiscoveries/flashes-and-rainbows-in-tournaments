@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9 (Lean 4 Formalization)"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+date-released: "2026-11-28"
+version: "1.0.0"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/flashes-and-rainbows-in-tournaments"
+url: "https://mathdiscoveries.org/results/flashes-and-rainbows-in-tournaments"

@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9"
+  description: "Unconditional pure-kernel Lean 4.35 + Mathlib formalization settling Conjectures 1.7 and 5.3 of Girão, Illingworth, Michel, Savery, and Scott (Combinatorica 44, 2024, arXiv:2305.13422) for (2, 4) and (3, 3): t_walk(2, 4) = t_path(2, 4) = 8, t_walk(3, 3) = t_path(3, 3) = 9, general lexicographic grid lower bound t(l, k) >= l^(k-1), Colour-Reduction / grid-embedding equivalence, exact small thresholds through t(2, 3) = 4, and complete walk-good = grid-embeddable classification with exact isomorphism-class counts ([1,1,1,1], [1,1,2,4,11,43,75,43], [1,1,2,4,11,39,116,185,107]) and extremal characterizations (43 classes on [2]^3, 107 classes on [3]^2). Proved in Lean with zero sorry, zero native_decide, zero external SAT/LRAT hypotheses, and standard axioms only (1,639 audited declarations across 65 modules). AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C20", "05C55", "05D10"]
+
+sources:
+  - title: "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/flashes-and-rainbows-in-tournaments"
+    type: paper
+    location: "https://mathdiscoveries.org/results/flashes-and-rainbows-in-tournaments"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      The companion paper (Draft 2). Main results: 6 of 6 in Lean (100%);
+      abstract claims: 5 of 5 in Lean (100%); all 9 proved claims in Lean
+      (1,639 audited declarations in VerifyDraft2.lean, zero sorry, zero
+      native_decide, standard axioms only, zero external SAT/LRAT hypotheses).
+      AI research agents built and directed by Tyler B. Hughes generated and
+      checked this work. No human mathematician has yet refereed the proof.
+  - title: "Flashes and Rainbows in Tournaments"
+    authors:
+      - "Antonio Girão"
+      - "Freddie Illingworth"
+      - "Lukas Michel"
+      - "Michael Savery"
+      - "Alex Scott"
+    id: "https://doi.org/10.1007/s00493-024-00090-7"
+    type: paper
+    location: "Combinatorica 44 (2024), 675-690 (arXiv:2305.13422v2)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      Primary source posing Conjectures 1.7 (walks) and 5.3 (paths). arXiv:2305.13422v2
+      read in full; publisher typeset Combinatorica printing is [to check].
+  - title: "Putting the pieces together: from graph decompositions to Ramsey theory"
+    authors:
+      - "Lukas Michel"
+    id: "https://doi.org/10.5287/ora-yqryd5jv2"
+    type: other
+    location: "DPhil Thesis, University of Oxford (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: >-
+      Chapter 6 (Section 6.4, Conjectures 6.6 and 6.23) read, confirming that
+      (2, 4) and (3, 3) remained open for arbitrary tournaments.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proved unconditionally in Lean 4.35 + Mathlib with standard axioms only
+    (propext, Classical.choice, Quot.sound): 14 of 14 compared theorems
+    (1,639 audited declarations verified by TournamentEdgeColor/VerifyDraft2.lean,
+    zero sorry, zero native_decide, zero external SAT/LRAT/Python hypotheses).
+    sorry_count does not count the sorry bodies of the statements in Challenge.lean,
+    which Solution.lean proves.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agents built and directed by Tyler B. Hughes"
+      tool_setup: "AI research agents wrote the Lean 4.35 + Mathlib formalization and cross-family agents audited statement fidelity against the companion paper."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization of heredity, obstruction, grid-embedding, and Weisfeiler-Leman non-isomorphism proofs."
+  spend_usd: "not tracked"
+  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: >-
+    Parameter order in Lean writes (k, l) for (monochromatic length, rainbow length),
+    matching Girão et al.'s (ell, k) via (k_Lean, l_Lean) = (ell, k). No statement
+    weakening or missing hypotheses; 3/3 upgraded main claims cross-family audited exact.
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review agents directed by Tyler B. Hughes"
+  notes: >-
+    Cross-family statement-fidelity audits verified all 9 proved paper claims exact
+    (6 original Draft 1 claims + 3 upgraded unconditional Max-Lean claims).
+    No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "TournamentEdgeColor"
+  statements:
+    - source: "Theorem 1 (t_walk(2, 4) = t_path(2, 4) = 8)"
+      lean: "TournamentEdgeColor.MaxLean.thm_t_2_4_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Unconditional pure-kernel proof of t_walk(2, 4) = t_path(2, 4) = 8 (zero external SAT/RUP hypotheses)."
+    - source: "Theorem 2 (t_walk(3, 3) = t_path(3, 3) = 9)"
+      lean: "TournamentEdgeColor.MaxLean.thm_t_3_3_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Unconditional pure-kernel proof of t_walk(3, 3) = t_path(3, 3) = 9 (zero external SAT/RUP hypotheses)."
+    - source: "Theorem 3 (general lexicographic grid lower bound, walks)"
+      lean: "TournamentEdgeColor.lexGrid_lower_bound"
+      module: "Solution"
+      status: proved
+      note: "For all k >= 1, l >= 1, ExistsAvoidingWalk (k ^ (l - 1)) k l."
+    - source: "Theorem 3 (general lexicographic grid lower bound, paths)"
+      lean: "TournamentEdgeColor.lexGrid_lower_bound_path"
+      module: "Solution"
+      status: proved
+      note: "For all k >= 1, l >= 1, ExistsAvoidingPath (k ^ (l - 1)) k l."
+    - source: "Theorem 4 (Colour-Reduction and grid-embedding equivalence)"
+      lean: "TournamentEdgeColor.bounded_palette_iff_gridEmbedding"
+      module: "Solution"
+      status: proved
+      note: "A finite tournament admits a d-colouring avoiding k-flashes and (d+1)-rainbows iff it embeds in [k]^d."
+    - source: "Corollary 1 (Colour Reduction implies Conjecture 1.7)"
+      lean: "TournamentEdgeColor.cr_implies_conj_1_7"
+      module: "Solution"
+      status: proved
+      note: "ColorReductionHolds k l implies t_walk(k, l) = k ^ (l - 1) for k >= 1, l >= 2."
+    - source: "Proposition 1 (complete walk-good = grid-embeddable classification & counts)"
+      lean: "TournamentEdgeColor.MaxLean.prop_grid_classification_unconditional"
+      module: "Solution"
+      status: proved
+      note: "Walk-good <-> grid-embeddable for (2,3), (2,4), (3,3), exact isomorphism-class counts [1,1,1,1], [1,1,2,4,11,43,75,43], [1,1,2,4,11,39,116,185,107], zero classes beyond maximal order, and extremal grid-tournament characterizations."
+    - source: "Proposition 1 (extremal (2, 4) grid-tournament characterization)"
+      lean: "TournamentEdgeColor.MaxLean.extremal_walkGood_iff_isGridTournament_2_4"
+      module: "Solution"
+      status: proved
+      note: "An 8-vertex tournament is (2, 4)-walk-good iff it is a grid tournament on [2]^3."
+    - source: "Proposition 1 (extremal (3, 3) grid-tournament characterization)"
+      lean: "TournamentEdgeColor.MaxLean.extremal_walkGood_iff_isGridTournament_3_3"
+      module: "Solution"
+      status: proved
+      note: "A 9-vertex tournament is (3, 3)-walk-good iff it is a grid tournament on [3]^2."
+    - source: "Proposition 1 (Colour Reduction for (2, 3), (2, 4), (3, 3))"
+      lean: "TournamentEdgeColor.MaxLean.colorReduction_23_24_33"
+      module: "Solution"
+      status: proved
+      note: "ColorReductionHolds holds unconditionally for (2, 3), (2, 4), and (3, 3)."
+    - source: "Section 3 boundary law (l = 1)"
+      lean: "TournamentEdgeColor.exact_k_1"
+      module: "Solution"
+      status: proved
+      note: "t_walk(k, 1) = t_path(k, 1) = 1 for all k >= 1."
+    - source: "Section 3 boundary law (k = 1)"
+      lean: "TournamentEdgeColor.exact_1_l"
+      module: "Solution"
+      status: proved
+      note: "t_walk(1, l) = t_path(1, l) = 1 for all l >= 1."
+    - source: "Proposition 2 (exact l = 2 law)"
+      lean: "TournamentEdgeColor.exact_k_2"
+      module: "Solution"
+      status: proved
+      note: "t_walk(k, 2) = t_path(k, 2) = k for all k >= 1."
+    - source: "Proposition 3 (exact (2, 3) law)"
+      lean: "TournamentEdgeColor.exact_2_3"
+      module: "Solution"
+      status: proved
+      note: "t_walk(2, 3) = t_path(2, 3) = 4."
+
+acknowledgements: "Built on Lean 4 and Mathlib."

@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TournamentEdgeColor.MaxLean.thm_t_2_4_unconditional",
+    "TournamentEdgeColor.MaxLean.thm_t_3_3_unconditional",
+    "TournamentEdgeColor.lexGrid_lower_bound",
+    "TournamentEdgeColor.lexGrid_lower_bound_path",
+    "TournamentEdgeColor.bounded_palette_iff_gridEmbedding",
+    "TournamentEdgeColor.cr_implies_conj_1_7",
+    "TournamentEdgeColor.MaxLean.prop_grid_classification_unconditional",
+    "TournamentEdgeColor.MaxLean.extremal_walkGood_iff_isGridTournament_2_4",
+    "TournamentEdgeColor.MaxLean.extremal_walkGood_iff_isGridTournament_3_3",
+    "TournamentEdgeColor.MaxLean.colorReduction_23_24_33",
+    "TournamentEdgeColor.exact_k_1",
+    "TournamentEdgeColor.exact_1_l",
+    "TournamentEdgeColor.exact_k_2",
+    "TournamentEdgeColor.exact_2_3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
