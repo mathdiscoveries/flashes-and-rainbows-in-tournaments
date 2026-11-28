@@ -5,7 +5,9 @@ Authors: Tyler B. Hughes
 module
 
 public import Mathlib.Data.Fin.Basic
+public import Mathlib.Data.Finset.Card
 public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.Pi
 public import Mathlib.Data.Fintype.Pigeonhole
 public import Mathlib.Order.ConditionallyCompleteLattice.Basic
 public import Mathlib.Order.Lattice.Nat
@@ -177,7 +179,9 @@ def TourneyIso {n : ℕ} (T₁ T₂ : Tournament n) : Prop :=
 
 theorem tourneyIso_equiv (n : ℕ) : Equivalence (@TourneyIso n) :=
   ⟨fun _ => ⟨Equiv.refl _, fun _ _ => Iff.rfl⟩,
-   fun ⟨e, he⟩ => ⟨e.symm, fun u v => by simpa using (he (e.symm u) (e.symm v)).symm⟩,
+   fun ⟨e, he⟩ => ⟨e.symm, fun u v =>
+     ⟨fun h => (congrArg₂ _ (e.apply_symm_apply u) (e.apply_symm_apply v)).mp ((he (e.symm u) (e.symm v)).2 h),
+      fun h => (he (e.symm u) (e.symm v)).1 ((congrArg₂ _ (e.apply_symm_apply u) (e.apply_symm_apply v)).mpr h)⟩⟩,
    fun ⟨e1, h1⟩ ⟨e2, h2⟩ => ⟨e2.trans e1, fun u v => (h1 (e2 u) (e2 v)).trans (h2 u v)⟩⟩
 
 /-- Setoid of tournament isomorphism on `Tournament n`. -/
@@ -192,15 +196,13 @@ def WalkGood (k l : ℕ) {n : ℕ} (T : Tournament n) : Prop :=
   ∃ (C : Type) (c : Fin n → Fin n → C), AvoidsWalk k l T c
 
 theorem walkGood_iff_of_iso {n k l : ℕ} {T₁ T₂ : Tournament n}
-    (hiso : TourneyIso T₁ T₂) : WalkGood k l T₁ ↔ WalkGood k l T₂ := by
-  have fwd : ∀ {A B : Tournament n}, TourneyIso A B → WalkGood k l A → WalkGood k l B := by
-    rintro A B ⟨e, he⟩ ⟨C, c, hmono, hrb⟩
-    refine ⟨C, fun u v => c (e u) (e v), ?_, ?_⟩
-    · rintro ⟨w, col, hcol⟩
-      exact hmono ⟨⟨fun i => e (w.vert i), fun i => (he _ _).2 (w.step i)⟩, col, hcol⟩
-    · rintro ⟨w, hw⟩
-      exact hrb ⟨⟨fun i => e (w.vert i), fun i => (he _ _).2 (w.step i)⟩, hw⟩
-  exact ⟨fwd hiso, fwd ((tourneyIso_equiv n).symm hiso)⟩
+    (hiso : TourneyIso T₁ T₂) : WalkGood k l T₁ ↔ WalkGood k l T₂ :=
+  let fwd : ∀ {A B : Tournament n}, TourneyIso A B → WalkGood k l A → WalkGood k l B :=
+    fun ⟨e, he⟩ ⟨C, c, hmono, hrb⟩ =>
+      ⟨C, fun u v => c (e u) (e v),
+       fun ⟨w, col, hcol⟩ => hmono ⟨⟨fun i => e (w.vert i), fun i => (he _ _).2 (w.step i)⟩, col, hcol⟩,
+       fun ⟨w, hw⟩ => hrb ⟨⟨fun i => e (w.vert i), fun i => (he _ _).2 (w.step i)⟩, hw⟩⟩
+  ⟨fwd hiso, fwd ((tourneyIso_equiv n).symm hiso)⟩
 
 /-- Lift an isomorphism-invariant predicate `P` on `Tournament n` to `TourneyClass n`. -/
 def ClassPred {n : ℕ} (P : Tournament n → Prop)
