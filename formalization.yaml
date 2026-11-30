@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9"
-  description: "Unconditional pure-kernel Lean 4.35 + Mathlib formalization settling Conjectures 1.7 and 5.3 of Girão, Illingworth, Michel, Savery, and Scott (Combinatorica 44, 2024, arXiv:2305.13422) for (2, 4) and (3, 3): t_walk(2, 4) = t_path(2, 4) = 8, t_walk(3, 3) = t_path(3, 3) = 9, general lexicographic grid lower bound t(l, k) >= l^(k-1), Colour-Reduction / grid-embedding equivalence, exact small thresholds through t(2, 3) = 4, and complete walk-good = grid-embeddable classification with exact isomorphism-class counts ([1,1,1,1], [1,1,2,4,11,43,75,43], [1,1,2,4,11,39,116,185,107]) and extremal characterizations (43 classes on [2]^3, 107 classes on [3]^2). Proved in Lean with zero sorry, zero native_decide, zero external SAT/LRAT hypotheses, and standard axioms only (1,639 audited declarations across 65 modules). Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/flashes-and-rainbows-in-tournaments . AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  description: "Unconditional pure-kernel Lean 4.35 + Mathlib formalization settling Conjectures 1.7 and 5.3 of Girão, Illingworth, Michel, Savery, and Scott (Combinatorica 44, 2024, arXiv:2305.13422) for (2, 4) and (3, 3): t_walk(2, 4) = t_path(2, 4) = 8, t_walk(3, 3) = t_path(3, 3) = 9, general lexicographic grid lower bound t(l, k) >= l^(k-1), Colour-Reduction / grid-embedding equivalence, exact small thresholds through t(2, 3) = 4, and complete walk-good = grid-embeddable classification with exact isomorphism-class counts ([1,1,1,1], [1,1,2,4,11,43,75,43], [1,1,2,4,11,39,116,185,107]) and extremal characterizations (43 classes on [2]^3, 107 classes on [3]^2). Proved in Lean with zero sorry, zero native_decide, zero external SAT/LRAT hypotheses, and standard axioms only (1,639 audited declarations across 65 modules). No human mathematician has yet refereed the proof. Preprint, interactive proof blueprint, and verification archive: https://mathdiscoveries.org/results/flashes-and-rainbows-in-tournaments."
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -24,7 +24,7 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      The companion paper (Draft 2). Main results: 6 of 6 in Lean (100%);
+      The companion paper (version 2). Main results: 6 of 6 in Lean (100%);
       abstract claims: 5 of 5 in Lean (100%); all 9 proved claims in Lean
       (1,639 audited declarations in VerifyDraft2.lean, zero sorry, zero
       native_decide, standard axioms only, zero external SAT/LRAT hypotheses).
@@ -83,7 +83,7 @@ automation:
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization of heredity, obstruction, grid-embedding, and Weisfeiler-Leman non-isomorphism proofs."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
@@ -97,7 +97,7 @@ review:
     - "AI review agents directed by Tyler B. Hughes"
   notes: >-
     Cross-family statement-fidelity audits verified all 9 proved paper claims exact
-    (6 original Draft 1 claims + 3 upgraded unconditional Max-Lean claims).
+    (6 original version 1 claims + 3 upgraded unconditional Max-Lean claims).
     No human mathematician has yet refereed the proof.
 
 alignment:
