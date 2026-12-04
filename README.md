@@ -30,6 +30,11 @@ lake build Challenge Solution TournamentEdgeColor.VerifyDraft2
 lake env lean TournamentEdgeColor/VerifyDraft2.lean
 ```
 
+## Prior Work and Antecedents
+
+- **Antonio Girão, Freddie Illingworth, Lukas Michel, Michael Savery, and Alex Scott**, *"Flashes and Rainbows in Tournaments"* (`https://doi.org/10.1007/s00493-024-00090-7`) — Primary source posing Conjectures 1.7 (walks) and 5.3 (paths). arXiv:2305.13422v2 read in full; publisher typeset Combinatorica printing is [to check].
+- **Lukas Michel**, *"Putting the pieces together: from graph decompositions to Ramsey theory"* (`https://doi.org/10.5287/ora-yqryd5jv2`) — Chapter 6 (Section 6.4, Conjectures 6.6 and 6.23) read, confirming that (2, 4) and (3, 3) remained open for arbitrary tournaments.
+
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
