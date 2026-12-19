@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import TournamentEdgeColor.GridLowerBound
@@ -13,13 +18,14 @@ Formalizes:
 2. **Verified RUP (Reverse Unit Propagation) Proof Checker** (`isRUP`, `checkRUPProof`) with
    unconditional kernel soundness (`checkRUPProof_sound : checkRUPProof F proof = true → Unsat F`).
 3. **Exact Palette-Free Orientation+SameColour CNF Encoding** `tourneyPathCNF n k l`
-   (matching `R19-3`'s `fullsat.py`), together with BOTH directions of equisatisfiability:
+   (matching the external `fullsat.py` encoder), together with BOTH directions of equisatisfiability:
    - `avoidingPath_satisfies_cnf` & `not_existsAvoidingPath_of_unsat`: any path-avoiding
      coloured tournament on `Fin n` (over ANY colour type `C`) satisfies `tourneyPathCNF n k l`;
    - `existsAvoidingPath_of_sat`: conversely, any satisfying assignment yields an explicit
      path-avoiding coloured tournament on `Fin n`;
    - `not_existsAvoidingPath_iff_unsat_tourneyPathCNF`: exact biconditional equivalence.
-4. **Exact Symmetry-Breaking Bridges** matching the 4 LRAT-verified files in `R19-3/lrat-check`:
+4. **Exact Symmetry-Breaking Bridges** matching the encodings of 4 external certificate files
+   (the companion verification archive reports these as LRAT-checked; the certificate files and their checker receipts are not shipped or pinned in this package):
    - `tourneyPathCNF_TT4 n k l` (WLOG `TT_4` on vertices `0..3`, matching `s_2_4_9_path.lrat`,
      justified unconditionally for all `n ≥ 8` by `exists_TT4_of_ge_8`);
    - `cube33A`, `cube33B`, `cube33C` (WLOG `TT_4 + arc(0,4) + arc(0,5) + arc(4,5)` with the
@@ -396,7 +402,7 @@ end RUPChecker
 section TourneyCNFEncoding
 
 /-- Variables of the palette-free tournament orientation + colour-equality CNF encoding
-(matching `R19-3`'s `fullsat.py`):
+(matching the external `fullsat.py` encoder):
 - `orient u v` (`u < v`): arc orientation `u → v` (false means `v → u`);
 - `same e₁ e₂` (`e₁ < e₂`): undirected edges `e₁` and `e₂` receive the same colour. -/
 inductive TourneyVar : Type
@@ -674,8 +680,8 @@ def noMonoPathClauses (n k : ℕ) : CNF TourneyVar :=
 def noRainbowPathClauses (n l : ℕ) : CNF TourneyVar :=
   (distinctSeqs n (l + 1)).map (rainbowPathClause n)
 
-/-- **Exact Palette-Free Tournament Path CNF** `tourneyPathCNF n k l` (matching `R19-3`'s
-`fullsat.py`): satisfiable iff there exists an `n`-vertex tournament and an edge colouring
+/-- **Exact Palette-Free Tournament Path CNF** `tourneyPathCNF n k l` (matching the external
+`fullsat.py` encoder): satisfiable iff there exists an `n`-vertex tournament and an edge colouring
 (over SOME colour set) avoiding monochromatic directed `k`-paths and rainbow directed `l`-paths. -/
 def tourneyPathCNF (n k l : ℕ) : CNF TourneyVar :=
   transClauses n ++ noMonoPathClauses n k ++ noRainbowPathClauses n l
@@ -1452,7 +1458,8 @@ theorem t_2_4_exact (h_rup_2_4 : ∃ proof, checkRUPProof (tourneyPathCNF 9 2 4)
   exact t_2_4_exact_of_unsat (checkRUPProof_sound _ proof hproof)
 
 /-- **Headline Theorem (`t(2, 4) = 8`, Exact `TT_4` Symmetry-Broken RUP Form):**
-matches the LRAT-verified single-SAT proof `s_2_4_9_path.lrat` (`R19-3/lrat-check/lrat-check.md`),
+matches the encoding of the external single-SAT proof `s_2_4_9_path.lrat`
+(the companion verification archive reports it as LRAT-checked; the certificate file and its checker receipt are not shipped or pinned in this package),
 using the unconditional `exists_TT4_of_ge_8` reduction. -/
 theorem t_2_4_exact_of_tt4_rup
     (h_rup_tt4 : ∃ proof, checkRUPProof (tourneyPathCNF_TT4 9 2 4) proof = true) :
@@ -1482,8 +1489,9 @@ theorem t_3_3_exact (h_rup_3_3 : ∃ proof, checkRUPProof (tourneyPathCNF 10 3 3
   exact t_3_3_exact_of_unsat (checkRUPProof_sound _ proof hproof)
 
 /-- **Headline Theorem (`t(3, 3) = 9`, Exact 3-Cube RUP Form):**
-matches the three LRAT-verified cube proofs `c33A.lrat`, `c33B.lrat`, `c33C.lrat`
-(`R19-3/lrat-check/lrat-check.md`), using the unconditional `exists_TT4_and_out2_of_ge_10`
+matches the encodings of the three external cube proofs `c33A.lrat`, `c33B.lrat`,
+`c33C.lrat` (the companion verification archive reports these as LRAT-checked; the certificate files and their checker receipts are not shipped or pinned in this package),
+using the unconditional `exists_TT4_and_out2_of_ge_10`
 and 3-way colour-split reduction. -/
 theorem t_3_3_exact_of_cube33_rup
     (h_rup_A : ∃ proof, checkRUPProof (cube33A 10) proof = true)

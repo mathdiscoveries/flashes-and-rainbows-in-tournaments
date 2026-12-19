@@ -2,7 +2,7 @@
   "title": "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9 (Lean 4 Formalization)",
   "upload_type": "software",
   "access_right": "open",
-  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization proving all 6 of 6 main results and all 9 of 9 proved paper claims (1,639 axiom-audited declarations, 14 compared headline theorems in Challenge.lean / Solution.lean, zero sorry, zero native_decide, standard axioms propext, Classical.choice, and Quot.sound only, zero external SAT/LRAT certificates): t_walk(2, 4) = t_path(2, 4) = 8, t_walk(3, 3) = t_path(3, 3) = 9, general lexicographic grid lower bound, Colour-Reduction / grid-embedding equivalence, and complete walk-good = grid-embeddable classification with exact isomorphism-class counts (43 and 107 extremal classes). AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof.",
+  "description": "Unconditional pure-kernel Lean 4.35 + Mathlib formalization of all 6 of 6 main results of the companion paper (Theorems 1-4, Corollary 5 and Proposition 6; the claim ledger fidelity.json flags claims C01-C05 as main under its own convention) and all 9 of 9 proved paper claims, in the forms recorded in fidelity.json. Theorem 3 is formalized in its existence form only (for all l, k >= 1 an avoiding tournament on l^(k-1) vertices exists, for walks and for paths); the paper's consequences t_path(l, k) >= t_walk(l, k) >= l^(k-1) for the sSup-defined thresholds are not formalized in general, because they also need boundedness of the admissible orders (fidelity.json claims C03 and C04). (14 compared headline theorems proved in Solution.lean and the library with zero sorry, zero native_decide, standard axioms propext, Classical.choice, and Quot.sound only, and zero external SAT/LRAT certificates, per #print axioms on the 1,644 declarations explicitly listed in VerifyDraft2.lean; Challenge.lean holds the statements with sorry placeholders by design): t_walk(2, 4) = t_path(2, 4) = 8, t_walk(3, 3) = t_path(3, 3) = 9, a general lexicographic grid construction (an avoiding tournament on l^(k-1) vertices), Colour-Reduction / grid-embedding equivalence, and complete walk-good = grid-embeddable classification with exact isomorphism-class counts (43 and 107 extremal classes). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -34,7 +34,42 @@
       "identifier": "https://doi.org/10.5287/ora-yqryd5jv2",
       "relation": "references",
       "resource_type": "publication-thesis"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00373-021-02313-w",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00373-005-0618-z",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF02351589",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/00029890.1959.11989405",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-319-09284-3_31",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-319-63046-5_14",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-030-72013-1_12",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+  "notes": "Unrefereed. Generated and checked by AI systems."
 }

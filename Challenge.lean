@@ -22,7 +22,9 @@ and Scott (Combinatorica 44, 2024), Conjectures 1.7 and 5.3 for `(2, 4)` and `(3
 
 - `t_walk(2, 4) = t_path(2, 4) = 8` (`thm_t_2_4_unconditional`)
 - `t_walk(3, 3) = t_path(3, 3) = 9` (`thm_t_3_3_unconditional`)
-- General lexicographic grid lower bound `t_walk(k, l) >= k^(l-1)` and `t_path(k, l) >= k^(l-1)`
+- General lexicographic grid construction: for all `k, l >= 1` an avoiding tournament on
+  `k^(l-1)` vertices exists, for walks and for paths (the order lower bound behind
+  `t(k, l) >= k^(l-1)`; the corresponding inequality for the `sSup`-defined `t_walk`/`t_path` additionally needs the admissible orders to be bounded, which is formalized only in the exact cases)
 - Colour-Reduction / grid-embedding equivalence (`bounded_palette_iff_gridEmbedding`)
 - Colour Reduction implies Conjecture 1.7 (`cr_implies_conj_1_7`)
 - Complete walk-good = grid-embeddable classification and exact isomorphism-class counts
@@ -133,11 +135,13 @@ def ColorReductionHolds (k l : ℕ) : Prop :=
     (∃ (C : Type) (c : Fin n → Fin n → C), AvoidsWalk k l T c) →
     ∃ c' : Fin n → Fin n → Fin (l - 1), AvoidsWalk k l T c'
 
-/-- General lexicographic grid lower bound for walks (`t_walk(k, l) ≥ k^(l-1)`). -/
+/-- General lexicographic grid construction for walks: an avoiding tournament on `k^(l-1)`
+vertices exists (an order lower bound; it does not by itself bound the `sSup` `t_walk`). -/
 theorem lexGrid_lower_bound {k l : ℕ} (hk : 1 ≤ k) (hl : 1 ≤ l) :
     ExistsAvoidingWalk (k ^ (l - 1)) k l := sorry
 
-/-- General lexicographic grid lower bound for paths (`t_path(k, l) ≥ k^(l-1)`). -/
+/-- General lexicographic grid construction for paths: an avoiding tournament on `k^(l-1)`
+vertices exists (an order lower bound; it does not by itself bound the `sSup` `t_path`). -/
 theorem lexGrid_lower_bound_path {k l : ℕ} (hk : 1 ≤ k) (hl : 1 ≤ l) :
     ExistsAvoidingPath (k ^ (l - 1)) k l := sorry
 
@@ -241,7 +245,7 @@ theorem extremal_walkGood_iff_isGridTournament_3_3 (T : Tournament 9) :
 theorem colorReduction_23_24_33 :
     ColorReductionHolds 2 3 ∧ ColorReductionHolds 2 4 ∧ ColorReductionHolds 3 3 := sorry
 
-/-- **Proposition 1 (Unconditional):** Complete walk-good = grid-embeddable classification
+/-- **Proposition 6 (Unconditional):** Complete walk-good = grid-embeddable classification
 and exact isomorphism-class counts for `(2, 3)`, `(2, 4)`, and `(3, 3)`. -/
 theorem prop_grid_classification_unconditional :
     -- 1. Universal walk-good ↔ grid-embeddable equivalences for all n

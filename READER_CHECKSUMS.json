@@ -1,0 +1,509 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "37cff891339721727c2255b9765185ee7038f3c9a6e616c56ed716030ce9a12a",
+      "source_lines": 40,
+      "reader_sha256": "d3609808002e8b908c9ce5a3980f81da4642ed487d97aa8ea84d5c7f61057eab",
+      "reader_lines": 75,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Challenge.lean",
+      "source_sha256": "33e23fbaecd6f0110617ce92969ceba9cc27c94af5bc0f593e6e560120118e9d",
+      "source_lines": 277,
+      "reader_sha256": "33e23fbaecd6f0110617ce92969ceba9cc27c94af5bc0f593e6e560120118e9d",
+      "reader_lines": 277,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9cc178c9c500a02c1870a921507bd5328a2f986543a2650174765b823ee803d3",
+      "dossier_code_sha256": "772a3a239f9d9d17820d216bef502730b532ca4ef2b9a51d3cd1ccd96aa21823",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "23ba36ba66d548a369b35d7f8e292d9993b26f51cb559236f8dd1905ed737ec7",
+      "source_lines": 49,
+      "reader_sha256": "2f35ed6848c2f308adf0f1fe96b2a4d5eb34248b29e092f4ff3db0cd042868b5",
+      "reader_lines": 51,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "TournamentEdgeColor/MaxLean.lean",
+      "source_sha256": "0673d30b7572d252a889b6338430c0fb3b8c20a73293819ddc75b82b27fcb6a5",
+      "source_lines": 158,
+      "reader_sha256": "0673d30b7572d252a889b6338430c0fb3b8c20a73293819ddc75b82b27fcb6a5",
+      "reader_lines": 158,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9f3eca00c69dbdabcf692c3a2f2445e19dd1a123d17c822749bddb965750fdc3",
+      "dossier_code_sha256": "a851dbcd795b5a2f2d2424755dc7d3fc287275d0d121b5027de6f9a4a62c7241",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "TournamentEdgeColor/Sanity.lean",
+      "source_sha256": "612d0356b1e6ea404880e59674d94d7422e47650362629cc1304d756dbe97861",
+      "source_lines": 303,
+      "reader_sha256": "612d0356b1e6ea404880e59674d94d7422e47650362629cc1304d756dbe97861",
+      "reader_lines": 303,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d6513271f4ac07427109d8e6b3596718d187e8bff350387f074b9676aa376238",
+      "dossier_code_sha256": "c89e59f19906dd2c848d38926ee778e487f5d0bceeb1644a893edda581377047",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "mod_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "mod_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "TournamentEdgeColor/Verify.lean",
+      "source_sha256": "9b97b1e434ae17b1eeb9449f407c7f1057d7bb5465b473dd7eca6b89297bc764",
+      "source_lines": 1685,
+      "reader_sha256": "9b97b1e434ae17b1eeb9449f407c7f1057d7bb5465b473dd7eca6b89297bc764",
+      "reader_lines": 1685,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9fa54d5474735132d8d42b13e499a88da145899d178005bdf23317539c5470b7",
+      "dossier_code_sha256": "1eb5ffe2f34849d7315990e62a658f8755192cd08bfaf5167bc0595baaa7fca1",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "TournamentEdgeColor/fidelity.json",
+      "source_sha256": "d826d1792b228675f88c54a945bc2ac65ec7a5c98847b351cf1815f22157b39d",
+      "source_lines": 236,
+      "reader_sha256": "afbf65f32b7f8dc045d9e8e4d383c316d400b4e9f1806f36001ad22411023e5c",
+      "reader_lines": 207,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "TournamentEdgeColor/receipt.json",
+      "source_sha256": "7617a2d23750f84cee3ec1992e3eeeb8b3ff92aef14d81bc82fbafdd23bda1c5",
+      "source_lines": 6641,
+      "reader_sha256": "3dbcb2a635cf58e496c29c3639eda3770724d88f8004e2fcad519b8fe7f9994d",
+      "reader_lines": 6267,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "01c36cb1f33deec378f0e4e59912ab4f0f501491a0ce6742325547e35fc5894b",
+      "source_lines": 312,
+      "reader_sha256": "2621beece8a7c7d357792aef1462025d6733e7603fb2657979c8a823222b8f06",
+      "reader_lines": 312,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

@@ -15,7 +15,8 @@ entire `TournamentEdgeColor` library: all 114 original declarations (`Defs`,
 `GridLowerBound`, `SATCert`) plus all 1,525 pure-kernel Max-Lean declarations
 (`MaxLeanCore`, `NonIsoCheck`, `Class23`, `Bad24_1..4`, `Obs24`, `Ext24_1..6`,
 `Class24`, `Bad33P_01..16`, `Bad33W`, `Obs33`, `Ext33_01..24`, `Class33`,
-`MaxLean`) = 1,639 audited declarations total.
+`MaxLean`) plus the 5 closed instantiation witnesses (`Witnesses`) = 1,644 audited
+declarations total.
 -/
 
 -- Original TournamentEdgeColor declarations (114)
@@ -1660,3 +1661,10 @@ entire `TournamentEdgeColor` library: all 114 original declarations (`Defs`,
 #print axioms TournamentEdgeColor.MaxLean.good33PTrie_9_sound
 #print axioms TournamentEdgeColor.MaxLean.good33PTrie_10_all
 #print axioms TournamentEdgeColor.MaxLean.good33PTrie_10_sound
+
+-- Closed instantiation witnesses (Witnesses.lean: 5 decls)
+#print axioms TournamentEdgeColor.Witnesses.lexGrid_lower_bound_nonvacuous
+#print axioms TournamentEdgeColor.Witnesses.bounded_palette_iff_gridEmbedding_nonvacuous
+#print axioms TournamentEdgeColor.Witnesses.exact_k_2_nonvacuous
+#print axioms TournamentEdgeColor.Witnesses.existsAvoidingPath_iff_sat_tourneyPathCNF_nonvacuous
+#print axioms TournamentEdgeColor.Witnesses.not_existsAvoidingWalk_3_2_2

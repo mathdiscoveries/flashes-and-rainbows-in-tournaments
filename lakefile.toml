@@ -1,6 +1,6 @@
 name = "flashes_and_rainbows_in_tournaments"
-version = "1.0.0"
-defaultTargets = ["Challenge", "Solution"]
+version = "0.1.0"
+defaultTargets = ["TournamentEdgeColor", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false

@@ -340,12 +340,7 @@ theorem tourneyIso_trans {n : ℕ} {T₁ T₂ T₃ : Tournament n}
   exact (he1 (e2 u) (e2 v)).trans (he2 u v)
 
 theorem tourneyIso_equiv (n : ℕ) : Equivalence (@TourneyIso n) :=
-  ⟨fun _ => ⟨Equiv.refl _, fun _ _ => Iff.rfl⟩,
-   fun h => Exists.elim h fun e he => ⟨e.symm, fun u v =>
-     ⟨fun hu => (congrArg₂ _ (e.apply_symm_apply u) (e.apply_symm_apply v)).mp ((he (e.symm u) (e.symm v)).2 hu),
-      fun hu => (he (e.symm u) (e.symm v)).1 ((congrArg₂ _ (e.apply_symm_apply u) (e.apply_symm_apply v)).mpr hu)⟩⟩,
-   fun h1 h2 => Exists.elim h1 fun e1 he1 => Exists.elim h2 fun e2 he2 =>
-     ⟨e2.trans e1, fun u v => (he1 (e2 u) (e2 v)).trans (he2 u v)⟩⟩
+  ⟨tourneyIso_refl, fun h => tourneyIso_symm h, fun h1 h2 => tourneyIso_trans h1 h2⟩
 
 /-- Setoid of tournament isomorphism on `Tournament n`. -/
 def tourneySetoid (n : ℕ) : Setoid (Tournament n) :=
@@ -390,17 +385,7 @@ theorem walkGood_of_iso {n k l : ℕ} {T₁ T₂ : Tournament n}
 
 theorem walkGood_iff_of_iso {n k l : ℕ} {T₁ T₂ : Tournament n}
     (hiso : TourneyIso T₁ T₂) : WalkGood k l T₁ ↔ WalkGood k l T₂ :=
-  let fwd : ∀ {A B : Tournament n}, TourneyIso A B → WalkGood k l A → WalkGood k l B :=
-    fun hIso hGood =>
-      Exists.elim hIso fun e he =>
-      Exists.elim hGood fun C hC =>
-      Exists.elim hC fun c hc =>
-        ⟨C, fun u v => c (e u) (e v),
-         fun hmw => Exists.elim hmw fun w hw => Exists.elim hw fun col hcol =>
-           hc.1 ⟨⟨fun i => e (w.vert i), fun i => (he _ _).2 (w.step i)⟩, col, hcol⟩,
-         fun hrw => Exists.elim hrw fun w hw =>
-           hc.2 ⟨⟨fun i => e (w.vert i), fun i => (he _ _).2 (w.step i)⟩, hw⟩⟩
-  ⟨fwd hiso, fwd ((tourneyIso_equiv n).symm hiso)⟩
+  ⟨walkGood_of_iso hiso, walkGood_of_iso (tourneyIso_symm hiso)⟩
 
 theorem pathGood_of_iso {n k l : ℕ} {T₁ T₂ : Tournament n}
     (hiso : TourneyIso T₁ T₂) (h : PathGood k l T₁) : PathGood k l T₂ := by

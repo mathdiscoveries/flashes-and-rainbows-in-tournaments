@@ -1,0 +1,207 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "e86504aaf2f54ab2d9578e0fed73b16824c404f710194469d77e3afca1f04226",
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "\nEvery edge colouring of every `9`-vertex tournament contains a monochromatic directed `2`-path or a rainbow directed `4`-path (hence a `2`-flash or a `4`-rainbow walk); some `8`-vertex tournament has a colouring avoiding `2`-flash walks and `4`-rainbow walks. Consequently `t_walk(2, 4) = t_path(2, 4) = 8`.\n\nLean: `IsExactWalkThreshold 2 4 8 ∧ IsExactPathThreshold 2 4 8 ∧ t_walk 2 4 = 8 ∧ t_path 2 4 = 8`. The paper names the witness (the lexicographic grid tournament on `{1, 2}^3` with a `3`-colouring); the compared statement asserts existence of an `8`-vertex walk-good tournament. That the `8`-vertex walk-good tournaments are exactly the grid tournaments on `[2]^3` is C08.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.thm_t_2_4_unconditional",
+      "lean_statement_sha256": "0ca91ec5e536d16478311d92a312c757d06800f682773df971400fa57d1e32d3",
+      "nonvacuous_witness": null,
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "\nEvery edge colouring of every `10`-vertex tournament contains a monochromatic directed `3`-path or a rainbow directed `3`-path (hence a `3`-flash or a `3`-rainbow walk); some `9`-vertex tournament has a colouring avoiding `3`-flash walks and `3`-rainbow walks. Consequently `t_walk(3, 3) = t_path(3, 3) = 9`.\n\nLean: `IsExactWalkThreshold 3 3 9 ∧ IsExactPathThreshold 3 3 9 ∧ t_walk 3 3 = 9 ∧ t_path 3 3 = 9`. The paper names the witness (the lexicographic grid tournament on `{1, 2, 3}^2` with a `2`-colouring); the compared statement asserts existence. The grid characterization at order `9` is C09.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.thm_t_3_3_unconditional",
+      "lean_statement_sha256": "ed6d93719a9ee5bfb7cfb991c7b7ee0584541c350344d1262ab0d590b1a9c6bc",
+      "nonvacuous_witness": null,
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "\nFor all integers `ℓ ≥ 1` and `k ≥ 1`, some tournament on `ℓ^(k-1)` vertices has an edge colouring avoiding `ℓ`-flash walks and `k`-rainbow walks.\n\nLean: `{k l} (hk : 1 ≤ k) (hl : 1 ≤ l) : ExistsAvoidingWalk (k ^ (l - 1)) k l`. The paper names the witness (the transitive lexicographic grid tournament on `{1, …, ℓ}^(k-1)`); the compared statement asserts existence. Not in this compared theorem: the paper's consequence \"hence `t_walk(ℓ, k) ≥ ℓ^(k-1)`\". Since `t_walk` is an `sSup` on `ℕ`, that inequality would also need the set of walk-admissible orders to be bounded, which is not formalized for general `(ℓ, k)`; where the threshold itself is proved (C01, C02, C06 under Colour Reduction, C11 to C14) the bound is part of that claim.\n\n",
+      "lean_theorem": "TournamentEdgeColor.lexGrid_lower_bound",
+      "lean_statement_sha256": "feaca6e69c56127c6f91bf8c9cef5d924456073fea04070c03c3439021f6120e",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.lexGrid_lower_bound_nonvacuous",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "\nFor all integers `ℓ ≥ 1` and `k ≥ 1`, some tournament on `ℓ^(k-1)` vertices has an edge colouring avoiding monochromatic directed `ℓ`-paths and rainbow directed `k`-paths.\n\nLean: `{k l} (hk : 1 ≤ k) (hl : 1 ≤ l) : ExistsAvoidingPath (k ^ (l - 1)) k l`. The compared statement asserts existence. Not in this compared theorem: the paper's consequence \"hence `t_path(ℓ, k) ≥ ℓ^(k-1)`\" and the inequality `t_path ≥ t_walk` of the paper's display. Since `t_path` is an `sSup` on `ℕ`, those inequalities would also need the set of path-admissible orders to be bounded, which is not formalized for general `(ℓ, k)`.\n\n",
+      "lean_theorem": "TournamentEdgeColor.lexGrid_lower_bound_path",
+      "lean_statement_sha256": "91cd00168ecf5718184f3c72bd0766b51290f8f7bdca11219d19215f04bf7ed1",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.lexGrid_lower_bound_path_nonvacuous",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C05",
+      "informal_statement": "\nFor all integers `ℓ ≥ 1`, `d ≥ 1` and every `n`-vertex tournament `T`: `T` has an edge colouring with at most `d` colours avoiding `ℓ`-flash walks and `(d + 1)`-rainbow walks if and only if `T` has a grid embedding into `{1, …, ℓ}^d`.\n\nLean: `{n k d} (hk : 1 ≤ k) (hd : 1 ≤ d) (T : Tournament n) : (∃ c : Fin n → Fin n → Fin d, AvoidsWalk k (d + 1) T c) ↔ HasGridEmbedding T k d`. \"At most `d` colours\" is a colouring into `Fin d`. The paper's final sentence (\"in particular, at most `ℓ^d` vertices\") is not part of this compared theorem (see Coverage Summary).\n\n",
+      "lean_theorem": "TournamentEdgeColor.bounded_palette_iff_gridEmbedding",
+      "lean_statement_sha256": "780b2464879872aa349327f99d7767414db5902f6302d0f00254c08d66e31829",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.bounded_palette_iff_gridEmbedding_nonvacuous",
+      "is_main": true,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C06",
+      "informal_statement": "\nFix integers `ℓ ≥ 1` and `k ≥ 2`. If every tournament with an `(ℓ, k)`-walk-good colouring over an arbitrary palette also has one with at most `k - 1` colours, then `t_walk(ℓ, k) = ℓ^(k-1)`.\n\nLean: `{k l} (hk : 1 ≤ k) (hl : 2 ≤ l) (hCR : ColorReductionHolds k l) : IsExactWalkThreshold k l (k ^ (l - 1)) ∧ t_walk k l = k ^ (l - 1)`.\n\n",
+      "lean_theorem": "TournamentEdgeColor.cr_implies_conj_1_7",
+      "lean_statement_sha256": "0e6e1daf6723bf9675cada25bb47b66cfa89f61d45cdf2c4e29a690f63a692cd",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.cr_implies_conj_1_7_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C07",
+      "informal_statement": "\nFor `(ℓ, k) ∈ {(2, 3), (2, 4), (3, 3)}` and every order `n`, a tournament on `n` vertices is `(ℓ, k)`-walk-good iff it has a grid embedding into `{1, …, ℓ}^(k-1)`. The numbers of isomorphism classes of walk-good tournaments for `n = 1, …, ℓ^(k-1)` are `1, 1, 1, 1` for `(2, 3)`; `1, 1, 2, 4, 11, 43, 75, 43` for `(2, 4)`; and `1, 1, 2, 4, 11, 39, 116, 185, 107` for `(3, 3)`. No walk-good tournament exists for `n > ℓ^(k-1)` (that is, `n ≥ 5`, `n ≥ 9`, `n ≥ 10` respectively). At maximal order the walk-good tournaments are exactly the grid tournaments on `{1, 2}^3` (order `8`) and on `{1, 2, 3}^2` (order `9`).\n\nLean: a conjunction of eleven parts in this order: the three walk-good ↔ `HasGridEmbedding` equivalences for all `n` (the paper says `n ≥ 1`; Lean also covers `n = 0`); the three count lists, each an equality of `List ℕ` of `walkGoodClassCount` values; the three non-existence statements beyond maximal order; and the two maximal-order characterizations with `IsGridTournament`. The paper's parenthetical \"Colour Reduction holds for all three parameter pairs\" is C10. The paper's further words \"the `43` grid-tournament classes\" and \"the `107` grid-tournament classes\" are the last entries of the count lists (orders `8` and `9`) combined with the maximal-order characterizations.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.prop_grid_classification_unconditional",
+      "lean_statement_sha256": "78269b0df8a8963584fe7cda98ef3e1aac9b76cc448800593cbf7c1d394fe52a",
+      "nonvacuous_witness": null,
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C08",
+      "informal_statement": "\nAn `8`-vertex tournament is `(2, 4)`-walk-good iff it is a grid tournament on `{1, 2}^3`.\n\nLean: `(T : Tournament 8) : WalkGood 2 4 T ↔ IsGridTournament T 2 3`. This is also the tenth conjunct of C07, stated separately.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.extremal_walkGood_iff_isGridTournament_2_4",
+      "lean_statement_sha256": "3a3df4a1c12cb6c1f9097270ed6f5c5aac5699e6c63eb096b35a4f36b7054bb9",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.extremal_walkGood_iff_isGridTournament_2_4_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C09",
+      "informal_statement": "\nA `9`-vertex tournament is `(3, 3)`-walk-good iff it is a grid tournament on `{1, 2, 3}^2`.\n\nLean: `(T : Tournament 9) : WalkGood 3 3 T ↔ IsGridTournament T 3 2`. This is also the eleventh conjunct of C07, stated separately.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.extremal_walkGood_iff_isGridTournament_3_3",
+      "lean_statement_sha256": "b2c8c06569058b08e81c49e28f2a482d9af0d9b072a9867e6af49eff7661a43e",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.extremal_walkGood_iff_isGridTournament_3_3_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "\nColour Reduction holds for `(ℓ, k) = (2, 3)`, `(2, 4)` and `(3, 3)`: every tournament with a walk-good colouring over an arbitrary palette has one with at most `k - 1` colours (`2`, `3` and `2` colours respectively).\n\nLean: `ColorReductionHolds 2 3 ∧ ColorReductionHolds 2 4 ∧ ColorReductionHolds 3 3`. With C06 this re-derives `t_walk(2, 3) = 4`, `t_walk(2, 4) = 8` and `t_walk(3, 3) = 9`.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.colorReduction_23_24_33",
+      "lean_statement_sha256": "d7f98541bf659d56c57e73f7c3530c0af1e36d975cdb5ddb0ad49bf99c6e081c",
+      "nonvacuous_witness": null,
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "informal_statement": "\nFor every integer `ℓ ≥ 1`, `t_walk(ℓ, 1) = t_path(ℓ, 1) = 1`.\n\nLean: `{k} (hk : 1 ≤ k) : IsExactWalkThreshold k 1 1 ∧ IsExactPathThreshold k 1 1 ∧ t_walk k 1 = 1 ∧ t_path k 1 = 1`. (Any arc is a rainbow walk of length `1`, so a good tournament has no arc and at most one vertex.)\n\n",
+      "lean_theorem": "TournamentEdgeColor.exact_k_1",
+      "lean_statement_sha256": "1ca5f4fdf80174b3a535ccced5e036a0a94b8e64e3e9628392162473f8dfea3b",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.exact_k_1_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "informal_statement": "\nFor every integer `k ≥ 1`, `t_walk(1, k) = t_path(1, k) = 1`.\n\nLean: `{l} (hl : 1 ≤ l) : IsExactWalkThreshold 1 l 1 ∧ IsExactPathThreshold 1 l 1 ∧ t_walk 1 l = 1 ∧ t_path 1 l = 1`. (Any arc is a monochromatic walk of length `1`.)\n\n",
+      "lean_theorem": "TournamentEdgeColor.exact_1_l",
+      "lean_statement_sha256": "540ae29d631fdb863c0fefdedb7a6d5aed041e19450bbb3cecaac4705a20dd92",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.exact_1_l_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C13",
+      "informal_statement": "\nFor every integer `ℓ ≥ 1`, `t_walk(ℓ, 2) = t_path(ℓ, 2) = ℓ`.\n\nLean: `{k} (hk : 1 ≤ k) : IsExactWalkThreshold k 2 k ∧ IsExactPathThreshold k 2 k ∧ t_walk k 2 = k ∧ t_path k 2 = k`.\n\n",
+      "lean_theorem": "TournamentEdgeColor.exact_k_2",
+      "lean_statement_sha256": "cebffa7e40092b520c428e525d5642171b35c97add7d96c133ea5121a5181876",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.exact_k_2_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "informal_statement": "\nFor both walks and paths, `t_walk(2, 3) = t_path(2, 3) = 4`.\n\nLean: `IsExactWalkThreshold 2 3 4 ∧ IsExactPathThreshold 2 3 4 ∧ t_walk 2 3 = 4 ∧ t_path 2 3 = 4`.\n\n",
+      "lean_theorem": "TournamentEdgeColor.exact_2_3",
+      "lean_statement_sha256": "058f624fd1fb651bdc2a5094189e0951c8ed619d8751e9656d5913eb26cd9957",
+      "nonvacuous_witness": null,
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "H01",
+      "role": "helper",
+      "informal_statement": "\nFor every `n`, isomorphism of tournaments on `{0, …, n - 1}` is reflexive, symmetric and transitive.\n\nLean: `(n : ℕ) : Equivalence (@TourneyIso n)`. This is what makes `tourneySetoid n` a setoid and `TourneyClass n` its quotient.\n\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.tourneyIso_equiv",
+      "lean_statement_sha256": "0eb0b1ae9baaee4bcddb9272b469c6f968214f61980bba98faae3f71abf81e41",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.tourneyIso_equiv_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "H02",
+      "role": "helper",
+      "informal_statement": "\nIf two tournaments on `{0, …, n - 1}` are isomorphic, then one is `(ℓ, k)`-walk-good if and only if the other is.\n\nLean: `{n k l} {T₁ T₂ : Tournament n} (hiso : TourneyIso T₁ T₂) : WalkGood k l T₁ ↔ WalkGood k l T₂`. This is what lets `ClassPred` lift `WalkGood` to `TourneyClass n` in `walkGoodClassCount`.\n",
+      "lean_theorem": "TournamentEdgeColor.MaxLean.walkGood_iff_of_iso",
+      "lean_statement_sha256": "bc7ccf65b910357c4d02d94b0b4d115ffa040e2aa5b4cd16a7dfa14f85e4d978",
+      "nonvacuous_witness": "TournamentEdgeColor.Sanity.walkGood_iff_of_iso_nonvacuous",
+      "is_main": false,
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "TournamentEdgeColor.ColorReductionHolds",
+      "justification": "At l = 0 natural subtraction truncates to 0. At l = 1 the true difference is already 0. Both produce Fin 0, so a nonempty vertex set admits no total ordered-pair colouring into it. The one-vertex example at (2,1) separates this from colouring only arcs. The uses in C06 have l ≥ 2, and in C10 the values are 3, 4 and 3, so all target palettes there are inhabited and have the intended size."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "TournamentEdgeColor.MaxLean.walkGoodClassCount",
+      "justification": "There are finitely many orientations of the unordered pairs of Fin n. The remaining structure fields are proofs. Taking the isomorphism quotient and then the subtype satisfying the invariant property preserves finiteness. Nat.card therefore returns the actual number of good classes, including a genuine zero if the subtype is empty."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "TournamentEdgeColor.cr_implies_conj_1_7",
+      "justification": "The explicit assumption 2 ≤ l makes l - 1 positive in the exponent and in the reduction premise. k ^ (l - 1) has the intended integer exponent at every allowed input."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "TournamentEdgeColor.lexGrid_lower_bound",
+      "justification": "The assumption 1 ≤ l excludes underflow in the exponent. At l = 1 the ordinary difference equals 0, so this asks for a walk-good tournament of order k^0 = 1."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "TournamentEdgeColor.lexGrid_lower_bound_path",
+      "justification": "The assumption 1 ≤ l excludes underflow in the exponent. At l = 1 the ordinary difference equals 0, so this asks for a path-good tournament of order k^0 = 1."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "TournamentEdgeColor.t_path",
+      "justification": "C01, C02 and C11–C14 pair the path supremum with path admissibility at M and exclusion at M + 1. Any larger good tournament restricts to a good subtournament at M + 1, so M is the unique maximum of a nonempty bounded set. C04 makes no path supremum claim."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "TournamentEdgeColor.t_walk",
+      "justification": "C01, C02, C06 and C11–C14 pair the walk supremum with walk admissibility at M and exclusion at M + 1, under the stated premises. Restricting any larger good tournament to M + 1 vertices contradicts exclusion, so M is the unique maximum of a nonempty bounded set. C03 makes no walk supremum claim."
+    }
+  ],
+  "shipped_source_files": 68
+}

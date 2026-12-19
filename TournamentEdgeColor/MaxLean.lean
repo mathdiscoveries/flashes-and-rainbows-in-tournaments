@@ -4,7 +4,9 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import TournamentEdgeColor
+public import TournamentEdgeColor.Defs
+public import TournamentEdgeColor.GridLowerBound
+public import TournamentEdgeColor.SATCert
 public import TournamentEdgeColor.Class23
 public import TournamentEdgeColor.Class24
 public import TournamentEdgeColor.Class33
@@ -98,7 +100,7 @@ theorem unsat_cube33C_10 : Unsat (cube33C 10) :=
 noncomputable def walkGoodClassCount (k l n : ℕ) : ℕ :=
   Nat.card { q : TourneyClass n // ClassPred (WalkGood k l) (fun h => walkGood_iff_of_iso h) q }
 
-/-- **Proposition 1 (Unconditional Pure-Kernel Lean 4):**
+/-- **Proposition 6 (Unconditional Pure-Kernel Lean 4):**
 Complete walk-good = grid-embeddable classification for `(2, 3)`, `(2, 4)`, and `(3, 3)`,
 exact isomorphism-class counts `[1, 1, 1, 1]`, `[1, 1, 2, 4, 11, 43, 75, 43]`, and
 `[1, 1, 2, 4, 11, 39, 116, 185, 107]`, zero classes above maximal order, and exact

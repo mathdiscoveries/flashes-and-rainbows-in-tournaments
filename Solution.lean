@@ -11,6 +11,6 @@ public import TournamentEdgeColor.MaxLean
 # Flashes and Rainbows in Edge-Coloured Tournaments — Solution Export
 
 Re-exports the complete pure-kernel Lean 4 formalization in `TournamentEdgeColor` and
-`TournamentEdgeColor.MaxLean` (`1,639` audited declarations, `0 sorry`, `0 native_decide`,
+`TournamentEdgeColor.MaxLean` (`1,644` audited declarations, `0 sorry`, `0 native_decide`,
 standard axioms `{propext, Classical.choice, Quot.sound}` only).
 -/

@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import Mathlib.Data.Fin.Basic
@@ -1017,7 +1022,8 @@ theorem exists_outdeg_ge {n : ℕ} (hn : 1 ≤ n) (T : Tournament n) :
 /-- **Exact `n ≥ 10` Cube-Base Decomposition:** every tournament on `n ≥ 10` vertices contains
 6 distinct vertices `f 0, ..., f 5` such that `f 0..f 3` span `TT_4` and `f 0 → f 4`,
 `f 0 → f 5`, `f 4 → f 5`. Directly justifies the exact symmetry-breaking base
-(`TT_4 + arc(0,4) + arc(0,5) + arc(4,5)`) of the 3 LRAT-verified cubes `c33A`, `c33B`, `c33C`. -/
+(`TT_4 + arc(0,4) + arc(0,5) + arc(4,5)`) of the 3 external cubes `c33A`, `c33B`, `c33C` (reported as LRAT-checked in the
+companion verification archive; not shipped or pinned in this package). -/
 theorem exists_TT4_and_out2_of_ge_10 {n : ℕ} (hn : 10 ≤ n) (T : Tournament n) :
     ∃ f : Fin 6 → Fin n,
       Function.Injective f ∧

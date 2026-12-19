@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import TournamentEdgeColor.Defs
@@ -12,14 +17,19 @@ Proves unconditionally (pure Lean 4 kernel, zero `native_decide`, standard 3 axi
 
 1. **Grid Embeddings & General Lexicographic Lower Bound (`∀ k ≥ 1, l ≥ 1`)**:
    - `GridPoint k d := Fin d → Fin k`, `IsGridEmbedding`, `HasGridEmbedding`, `IsGridTournament`.
-   - `gridEmbedding_avoidsWalk`: any tournament embedding into `[k]^d` (every arc strictly
-     increasing at least one coordinate) admits a `Fin d`-edge-colouring avoiding monochromatic
-     walks of length `k` and rainbow walks of length `d + 1`.
+   - `gridEmbedding_avoidsWalk_fin` (for positive dimensions `d ≥ 1`): any tournament embedding into
+     `[k]^d` (every arc strictly increasing at least one coordinate) admits a `Fin d`-edge-colouring
+     avoiding monochromatic walks of length `k` and rainbow walks of length `d + 1`.
+   - `gridEmbedding_avoidsWalk` (for all `k ≥ 1, d ≥ 0`): extends this to `d = 0` (relevant at
+     `l = 1`, where a one-vertex tournament embeds into `[k]^0` and cannot take a total colouring
+     into `Fin 0`), using an arbitrary inhabited palette (`PUnit` at `d = 0`, `Fin d` for `d ≥ 1`).
    - `lexGrid k d`: the transitive lexicographic tournament on `k ^ d` vertices (`[k]^d`),
      proving `lexGrid_lower_bound : ∀ k ≥ 1, l ≥ 1, ExistsAvoidingWalk (k ^ (l - 1)) k l`
-     (and `lexGrid_lower_bound_path`), yielding `t(2, 4) ≥ 8`, `t(3, 3) ≥ 9`, `t(2, 3) ≥ 4`,
-     `t(k, 2) ≥ k`, `t(2, 2) ≥ 2` for walks and paths alike.
-2. **Colour-Reduction ↔ Grid-Embedding Equivalence (`R19-3-1` part (b) & Open CR)**:
+     (and `lexGrid_lower_bound_path`), yielding avoiding tournaments of orders `8` at `(2, 4)`,
+     `9` at `(3, 3)`, `4` at `(2, 3)`, `k` at `(k, 2)` and `2` at `(2, 2)` for walks and paths
+     alike. These are order lower bounds; an inequality for the `sSup`-defined `t_walk`/`t_path`
+     also needs boundedness, which is formalized only in the exact cases below.
+2. **Colour-Reduction ↔ Grid-Embedding Equivalence & Open CR**:
    - `bounded_palette_iff_gridEmbedding`: for `k ≥ 1, d ≥ 1`, a tournament admits a
      `Fin d`-colouring avoiding monochromatic `k`-walks (equivalently avoiding `(k, d + 1)` walks)
      **if and only if** it embeds into the grid `[k]^d` (proved via the longest-incoming-walk
@@ -32,7 +42,7 @@ Proves unconditionally (pure Lean 4 kernel, zero `native_decide`, standard 3 axi
    - `exact_k_1`: `t_walk(k, 1) = t_path(k, 1) = 1` (`∀ k ≥ 1`).
    - `exact_1_l`: `t_walk(1, l) = t_path(1, l) = 1` (`∀ l ≥ 1`).
    - `exact_k_2`: `t_walk(k, 2) = t_path(k, 2) = k` (`∀ k ≥ 1`, via Rédei's Hamiltonian path theorem).
-   - `exact_2_3`: `t_walk(2, 3) = t_path(2, 3) = 4` (pure human proof via a Hamiltonian path on
+   - `exact_2_3`: `t_walk(2, 3) = t_path(2, 3) = 4` (elementary proof via a Hamiltonian path on
      5 vertices).
 -/
 
@@ -243,31 +253,31 @@ theorem lexGrid_lower_bound_path {k l : ℕ} (hk : 1 ≤ k) (hl : 1 ≤ l) :
     ExistsAvoidingPath (k ^ (l - 1)) k l :=
   existsAvoidingWalk_implies_existsAvoidingPath (lexGrid_lower_bound hk hl)
 
-/-- Unconditional lower bound `t_walk(2, 4) ≥ 8` and `t_path(2, 4) ≥ 8` (via `[2]^3`). -/
+/-- Avoiding tournaments of order `8` at `(2, 4)` for walks and paths (via `[2]^3`). -/
 theorem lower_bound_2_4 : ExistsAvoidingWalk 8 2 4 ∧ ExistsAvoidingPath 8 2 4 := by
   have h := lexGrid_lower_bound (k := 2) (l := 4) (by omega) (by omega)
   norm_num at h
   exact ⟨h, existsAvoidingWalk_implies_existsAvoidingPath h⟩
 
-/-- Unconditional lower bound `t_walk(3, 3) ≥ 9` and `t_path(3, 3) ≥ 9` (via `[3]^2`). -/
+/-- Avoiding tournaments of order `9` at `(3, 3)` for walks and paths (via `[3]^2`). -/
 theorem lower_bound_3_3 : ExistsAvoidingWalk 9 3 3 ∧ ExistsAvoidingPath 9 3 3 := by
   have h := lexGrid_lower_bound (k := 3) (l := 3) (by omega) (by omega)
   norm_num at h
   exact ⟨h, existsAvoidingWalk_implies_existsAvoidingPath h⟩
 
-/-- Unconditional lower bound `t_walk(2, 3) ≥ 4` and `t_path(2, 3) ≥ 4` (via `[2]^2`). -/
+/-- Avoiding tournaments of order `4` at `(2, 3)` for walks and paths (via `[2]^2`). -/
 theorem lower_bound_2_3 : ExistsAvoidingWalk 4 2 3 ∧ ExistsAvoidingPath 4 2 3 := by
   have h := lexGrid_lower_bound (k := 2) (l := 3) (by omega) (by omega)
   norm_num at h
   exact ⟨h, existsAvoidingWalk_implies_existsAvoidingPath h⟩
 
-/-- Unconditional lower bound `t_walk(k, 2) ≥ k` and `t_path(k, 2) ≥ k` (`∀ k ≥ 1`). -/
+/-- Avoiding tournaments of order `k` at `(k, 2)` for walks and paths (`∀ k ≥ 1`). -/
 theorem lower_bound_k_2 {k : ℕ} (hk : 1 ≤ k) :
     ExistsAvoidingWalk k k 2 ∧ ExistsAvoidingPath k k 2 := by
   have h := lexGrid_lower_bound (k := k) (l := 2) hk (by omega)
   simpa using And.intro h (existsAvoidingWalk_implies_existsAvoidingPath h)
 
-/-- Unconditional lower bound `t_walk(2, 2) ≥ 2` and `t_path(2, 2) ≥ 2`. -/
+/-- Avoiding tournaments of order `2` at `(2, 2)` for walks and paths. -/
 theorem lower_bound_2_2 : ExistsAvoidingWalk 2 2 2 ∧ ExistsAvoidingPath 2 2 2 :=
   lower_bound_k_2 (by omega)
 
@@ -294,7 +304,7 @@ def DirWalk.snoc {n m : ℕ} {T : Tournament n} (w : DirWalk T m) (v : Fin n)
       rw [hidx]
       exact hedge
 
-/-- **Height-Map Theorem (`R19-3-1` proof_attempt (2)):**
+/-- **Height-Map Theorem:**
 if a `Fin d`-edge-colouring of `T` has no monochromatic directed walk of length `k` (`k ≥ 1`),
 then the longest-incoming-walk height map `v ↦ (h_0(v), ..., h_{d-1}(v))` is a grid embedding
 of `T` into `[k]^d`. -/
@@ -377,7 +387,7 @@ theorem hasGridEmbedding_of_fin_no_monoWalk {n k d : ℕ} (hk : 1 ≤ k)
     rw [huv] at hlt
     exact lt_irrefl _ hlt
 
-/-- **Exact Colour-Reduction ↔ Grid-Embedding Equivalence (`R19-3-1` part (b)):**
+/-- **Exact Colour-Reduction ↔ Grid-Embedding Equivalence:**
 for all `k ≥ 1, d ≥ 1`, a tournament `T` admits a `Fin d`-edge-colouring avoiding monochromatic
 `k`-walks and rainbow `(d + 1)`-walks **if and only if** `T` embeds into the grid `[k]^d`. -/
 theorem bounded_palette_iff_gridEmbedding {n k d : ℕ} (hk : 1 ≤ k) (hd : 1 ≤ d)
@@ -394,15 +404,15 @@ theorem bounded_palette_card_le {n k d : ℕ} (hk : 1 ≤ k)
     n ≤ k ^ d :=
   gridEmbedding_card_le (hasGridEmbedding_of_fin_no_monoWalk hk c hno)
 
-/-- The **Colour-Reduction Conjecture (CR)** at `(k, l)` (open in general; verified exhaustively
-in `R19-3-1` for `(2, 3)`, `(2, 4)`, `(3, 3)`): every tournament admitting a `(k, l)`-walk-avoiding
+/-- The **Colour-Reduction Conjecture (CR)** at `(k, l)` (open in general; checked by
+exhaustive computer search for `(2, 3)`, `(2, 4)`, `(3, 3)`): every tournament admitting a `(k, l)`-walk-avoiding
 edge colouring over an arbitrary palette admits one using at most `l - 1` colours. -/
 def ColorReductionHolds (k l : ℕ) : Prop :=
   ∀ {n : ℕ} (T : Tournament n),
     (∃ (C : Type) (c : Fin n → Fin n → C), AvoidsWalk k l T c) →
     ∃ c' : Fin n → Fin n → Fin (l - 1), AvoidsWalk k l T c'
 
-/-- **CR implies Conjecture 1.7 (`R19-3-1` proof_attempt (3)):**
+/-- **CR implies Conjecture 1.7:**
 if Colour Reduction holds at `(k, l)` (`k ≥ 1, l ≥ 2`), then `t_walk(k, l) = k ^ (l - 1)`. -/
 theorem cr_implies_conj_1_7 {k l : ℕ} (hk : 1 ≤ k) (hl : 2 ≤ l)
     (hCR : ColorReductionHolds k l) :
