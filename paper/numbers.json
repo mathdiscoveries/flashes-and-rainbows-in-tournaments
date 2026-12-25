@@ -1,0 +1,956 @@
+{
+  "checks": [
+    {
+      "detail": "Box 1 snippet ran with its asserts",
+      "name": "box1_snippet",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex23_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex23_walk_avoid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex23_path_avoid",
+      "ok": true
+    },
+    {
+      "detail": "height map returns each vertex to its own grid point",
+      "name": "lex23_heights",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex24_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex24_walk_avoid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex24_path_avoid",
+      "ok": true
+    },
+    {
+      "detail": "height map returns each vertex to its own grid point",
+      "name": "lex24_heights",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex24_class_sum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex33_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex33_walk_avoid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex33_path_avoid",
+      "ok": true
+    },
+    {
+      "detail": "height map returns each vertex to its own grid point",
+      "name": "lex33_heights",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lex33_class_sum",
+      "ok": true
+    },
+    {
+      "detail": "directed 3-cycle: every 3-colouring has a 2-flash or 3-rainbow",
+      "name": "triangle_23_walks",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "small23_path_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "small23_walk_n4",
+      "ok": true
+    },
+    {
+      "detail": "only the regular tournament is bad",
+      "name": "bad5_24_walk",
+      "ok": true
+    },
+    {
+      "detail": "only the regular tournament is bad",
+      "name": "bad5_24_path",
+      "ok": true
+    },
+    {
+      "detail": "only the regular tournament is bad",
+      "name": "bad5_33_walk",
+      "ok": true
+    },
+    {
+      "detail": "only the regular tournament is bad",
+      "name": "bad5_33_path",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n6_walk_subset_path",
+      "ok": true
+    },
+    {
+      "detail": "each non-grid path-good witness has a monochromatic 3-cycle",
+      "name": "n6_nongrid_mono_triangle",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pairs22",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_23_n1",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_23_n2",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_23_n3",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_23_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "grid23_singletons_22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pairs23",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_24_n1",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_24_n2",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_24_n3",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_24_n4",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_24_n5",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_24_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "grid23_singletons_23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pairs32",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_33_n1",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_33_n2",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_33_n3",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_33_n4",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_33_n5",
+      "ok": true
+    },
+    {
+      "detail": "grid classes equal walk-good classes found by search",
+      "name": "grid_eq_walkgood_33_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "grid23_singletons_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "walk_failures_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a568_matches_enum_n1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a568_matches_enum_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a568_matches_enum_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a568_matches_enum_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a568_matches_enum_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "a568_matches_enum_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm18_23_float",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm18_24_float",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm18_33_float",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm18_43_float",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm18_25_float",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "a568_n1": {
+      "auxiliary": false,
+      "key": "a568_n1",
+      "note": "OEIS A000568 at n=1 (Burnside)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "a568_n10": {
+      "auxiliary": false,
+      "key": "a568_n10",
+      "note": "OEIS A000568 at n=10 (Burnside)",
+      "ratio": null,
+      "raw": "9733056",
+      "tex": "9{,}733{,}056",
+      "word": null
+    },
+    "a568_n2": {
+      "auxiliary": false,
+      "key": "a568_n2",
+      "note": "OEIS A000568 at n=2 (Burnside)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "a568_n3": {
+      "auxiliary": false,
+      "key": "a568_n3",
+      "note": "OEIS A000568 at n=3 (Burnside)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "a568_n4": {
+      "auxiliary": false,
+      "key": "a568_n4",
+      "note": "OEIS A000568 at n=4 (Burnside)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "a568_n5": {
+      "auxiliary": false,
+      "key": "a568_n5",
+      "note": "OEIS A000568 at n=5 (Burnside)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "a568_n6": {
+      "auxiliary": false,
+      "key": "a568_n6",
+      "note": "OEIS A000568 at n=6 (Burnside)",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "a568_n7": {
+      "auxiliary": false,
+      "key": "a568_n7",
+      "note": "OEIS A000568 at n=7 (Burnside)",
+      "ratio": null,
+      "raw": "456",
+      "tex": "456",
+      "word": "four hundred fifty-six"
+    },
+    "a568_n8": {
+      "auxiliary": false,
+      "key": "a568_n8",
+      "note": "OEIS A000568 at n=8 (Burnside)",
+      "ratio": null,
+      "raw": "6880",
+      "tex": "6880",
+      "word": "six thousand eight hundred eighty"
+    },
+    "a568_n9": {
+      "auxiliary": false,
+      "key": "a568_n9",
+      "note": "OEIS A000568 at n=9 (Burnside)",
+      "ratio": null,
+      "raw": "191536",
+      "tex": "191{,}536",
+      "word": "one hundred ninety-one thousand five hundred thirty-six"
+    },
+    "abstract_ratio": {
+      "auxiliary": false,
+      "key": "abstract_ratio",
+      "note": "Abstract claims in Lean",
+      "ratio": "5/5",
+      "raw": "5/5",
+      "tex": "5/5",
+      "word": null
+    },
+    "bad5_count": {
+      "auxiliary": false,
+      "key": "bad5_count",
+      "note": "Bad 5-vertex classes for (2,4) and (3,3), walks or paths",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "closure_modules": {
+      "auxiliary": false,
+      "key": "closure_modules",
+      "note": "Receipted Lean closure modules",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "cnf_vars_n10": {
+      "auxiliary": false,
+      "key": "cnf_vars_n10",
+      "note": "Orientation plus colour-equality variables at n=10",
+      "ratio": null,
+      "raw": "1035",
+      "tex": "1035",
+      "word": "one thousand thirty-five"
+    },
+    "cnf_vars_n9": {
+      "auxiliary": false,
+      "key": "cnf_vars_n9",
+      "note": "Orientation plus colour-equality variables at n=9",
+      "ratio": null,
+      "raw": "666",
+      "tex": "666",
+      "word": "six hundred sixty-six"
+    },
+    "enum_n1": {
+      "auxiliary": true,
+      "key": "enum_n1",
+      "note": "Classes of 1-vertex tournaments, direct enumeration",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "enum_n2": {
+      "auxiliary": true,
+      "key": "enum_n2",
+      "note": "Classes of 2-vertex tournaments, direct enumeration",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "enum_n3": {
+      "auxiliary": true,
+      "key": "enum_n3",
+      "note": "Classes of 3-vertex tournaments, direct enumeration",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "enum_n4": {
+      "auxiliary": true,
+      "key": "enum_n4",
+      "note": "Classes of 4-vertex tournaments, direct enumeration",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "enum_n5": {
+      "auxiliary": true,
+      "key": "enum_n5",
+      "note": "Classes of 5-vertex tournaments, direct enumeration",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "enum_n6": {
+      "auxiliary": true,
+      "key": "enum_n6",
+      "note": "Classes of 6-vertex tournaments, direct enumeration",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "forced22": {
+      "auxiliary": false,
+      "key": "forced22",
+      "note": "Forced pairs of [2]^2",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "forced23": {
+      "auxiliary": false,
+      "key": "forced23",
+      "note": "Forced pairs of [2]^3",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "forced32": {
+      "auxiliary": false,
+      "key": "forced32",
+      "note": "Forced pairs of [3]^2",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "free22": {
+      "auxiliary": false,
+      "key": "free22",
+      "note": "Free pairs of [2]^2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "free23": {
+      "auxiliary": false,
+      "key": "free23",
+      "note": "Free pairs of [2]^3",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "free24_4": {
+      "auxiliary": false,
+      "key": "free24_4",
+      "note": "Free pairs of [2]^4",
+      "ratio": null,
+      "raw": "55",
+      "tex": "55",
+      "word": "fifty-five"
+    },
+    "free32": {
+      "auxiliary": false,
+      "key": "free32",
+      "note": "Free pairs of [3]^2",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "lb25": {
+      "auxiliary": false,
+      "key": "lb25",
+      "note": "Grid lower bound l^(k-1) at (2,5)",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "lb43": {
+      "auxiliary": false,
+      "key": "lb43",
+      "note": "Grid lower bound l^(k-1) at (4,3)",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "lex24_arcs": {
+      "auxiliary": false,
+      "key": "lex24_arcs",
+      "note": "Arcs of the lexicographic grid tournament, (2,4)",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "lex24_c1": {
+      "auxiliary": false,
+      "key": "lex24_c1",
+      "note": "Arcs of colour 1 in the (2,4) witness",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "lex24_c2": {
+      "auxiliary": false,
+      "key": "lex24_c2",
+      "note": "Arcs of colour 2 in the (2,4) witness",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "lex24_c3": {
+      "auxiliary": false,
+      "key": "lex24_c3",
+      "note": "Arcs of colour 3 in the (2,4) witness",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "lex33_arcs": {
+      "auxiliary": false,
+      "key": "lex33_arcs",
+      "note": "Arcs of the lexicographic grid tournament, (3,3)",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "lex33_c1": {
+      "auxiliary": false,
+      "key": "lex33_c1",
+      "note": "Arcs of colour 1 in the (3,3) witness",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "lex33_c2": {
+      "auxiliary": false,
+      "key": "lex33_c2",
+      "note": "Arcs of colour 2 in the (3,3) witness",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "main_ratio": {
+      "auxiliary": false,
+      "key": "main_ratio",
+      "note": "Main results in pure-kernel Lean",
+      "ratio": "6/6",
+      "raw": "6/6",
+      "tex": "6/6",
+      "word": null
+    },
+    "nongrid33_n6": {
+      "auxiliary": false,
+      "key": "nongrid33_n6",
+      "note": "(3,3)-path-good, not walk-good classes on 6 vertices",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "open_claims": {
+      "auxiliary": false,
+      "key": "open_claims",
+      "note": "Open claims",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "orient22": {
+      "auxiliary": false,
+      "key": "orient22",
+      "note": "Free-pair orientations of [2]^2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "orient23": {
+      "auxiliary": false,
+      "key": "orient23",
+      "note": "Free-pair orientations of [2]^3",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "orient32": {
+      "auxiliary": false,
+      "key": "orient32",
+      "note": "Free-pair orientations of [3]^2",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "p33_n1": {
+      "auxiliary": false,
+      "key": "p33_n1",
+      "note": "(3,3)-path-good classes on 1 vertices (exact)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "p33_n2": {
+      "auxiliary": false,
+      "key": "p33_n2",
+      "note": "(3,3)-path-good classes on 2 vertices (exact)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "p33_n3": {
+      "auxiliary": false,
+      "key": "p33_n3",
+      "note": "(3,3)-path-good classes on 3 vertices (exact)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "p33_n4": {
+      "auxiliary": false,
+      "key": "p33_n4",
+      "note": "(3,3)-path-good classes on 4 vertices (exact)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "p33_n5": {
+      "auxiliary": false,
+      "key": "p33_n5",
+      "note": "(3,3)-path-good classes on 5 vertices (exact)",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "p33_n6": {
+      "auxiliary": false,
+      "key": "p33_n6",
+      "note": "(3,3)-path-good classes on 6 vertices (exact)",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "proved_ratio": {
+      "auxiliary": false,
+      "key": "proved_ratio",
+      "note": "Proved claims in pure-kernel Lean",
+      "ratio": "9/9",
+      "raw": "9/9",
+      "tex": "9/9",
+      "word": null
+    },
+    "thm18_23": {
+      "auxiliary": true,
+      "key": "thm18_23",
+      "note": "Theorem 1.8 bound of Girao et al., floor, (2,3)",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "thm18_24": {
+      "auxiliary": false,
+      "key": "thm18_24",
+      "note": "Theorem 1.8 bound of Girao et al., floor, (2,4)",
+      "ratio": null,
+      "raw": "271",
+      "tex": "271",
+      "word": "two hundred seventy-one"
+    },
+    "thm18_25": {
+      "auxiliary": false,
+      "key": "thm18_25",
+      "note": "Theorem 1.8 bound of Girao et al., floor, (2,5)",
+      "ratio": null,
+      "raw": "1312",
+      "tex": "1312",
+      "word": "one thousand three hundred twelve"
+    },
+    "thm18_33": {
+      "auxiliary": false,
+      "key": "thm18_33",
+      "note": "Theorem 1.8 bound of Girao et al., floor, (3,3)",
+      "ratio": null,
+      "raw": "90",
+      "tex": "90",
+      "word": "ninety"
+    },
+    "thm18_43": {
+      "auxiliary": false,
+      "key": "thm18_43",
+      "note": "Theorem 1.8 bound of Girao et al., floor, (4,3)",
+      "ratio": null,
+      "raw": "128",
+      "tex": "128",
+      "word": "one hundred twenty-eight"
+    },
+    "w24_n1": {
+      "auxiliary": false,
+      "key": "w24_n1",
+      "note": "(2,4) walk-good = grid classes, n=1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "w24_n2": {
+      "auxiliary": false,
+      "key": "w24_n2",
+      "note": "(2,4) walk-good = grid classes, n=2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "w24_n3": {
+      "auxiliary": false,
+      "key": "w24_n3",
+      "note": "(2,4) walk-good = grid classes, n=3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "w24_n4": {
+      "auxiliary": false,
+      "key": "w24_n4",
+      "note": "(2,4) walk-good = grid classes, n=4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "w24_n5": {
+      "auxiliary": false,
+      "key": "w24_n5",
+      "note": "(2,4) walk-good = grid classes, n=5",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "w24_n6": {
+      "auxiliary": false,
+      "key": "w24_n6",
+      "note": "(2,4) walk-good = grid classes, n=6",
+      "ratio": null,
+      "raw": "43",
+      "tex": "43",
+      "word": "forty-three"
+    },
+    "w24_n7": {
+      "auxiliary": false,
+      "key": "w24_n7",
+      "note": "(2,4) walk-good = grid classes, n=7",
+      "ratio": null,
+      "raw": "75",
+      "tex": "75",
+      "word": "seventy-five"
+    },
+    "w24_n8": {
+      "auxiliary": false,
+      "key": "w24_n8",
+      "note": "(2,4) walk-good = grid classes, n=8",
+      "ratio": null,
+      "raw": "43",
+      "tex": "43",
+      "word": "forty-three"
+    },
+    "w33_n1": {
+      "auxiliary": false,
+      "key": "w33_n1",
+      "note": "(3,3) walk-good = grid classes, n=1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "w33_n2": {
+      "auxiliary": false,
+      "key": "w33_n2",
+      "note": "(3,3) walk-good = grid classes, n=2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "w33_n3": {
+      "auxiliary": false,
+      "key": "w33_n3",
+      "note": "(3,3) walk-good = grid classes, n=3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "w33_n4": {
+      "auxiliary": false,
+      "key": "w33_n4",
+      "note": "(3,3) walk-good = grid classes, n=4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "w33_n5": {
+      "auxiliary": false,
+      "key": "w33_n5",
+      "note": "(3,3) walk-good = grid classes, n=5",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "w33_n6": {
+      "auxiliary": false,
+      "key": "w33_n6",
+      "note": "(3,3) walk-good = grid classes, n=6",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "w33_n7": {
+      "auxiliary": false,
+      "key": "w33_n7",
+      "note": "(3,3) walk-good = grid classes, n=7",
+      "ratio": null,
+      "raw": "116",
+      "tex": "116",
+      "word": "one hundred sixteen"
+    },
+    "w33_n8": {
+      "auxiliary": false,
+      "key": "w33_n8",
+      "note": "(3,3) walk-good = grid classes, n=8",
+      "ratio": null,
+      "raw": "185",
+      "tex": "185",
+      "word": "one hundred eighty-five"
+    },
+    "w33_n9": {
+      "auxiliary": false,
+      "key": "w33_n9",
+      "note": "(3,3) walk-good = grid classes, n=9",
+      "ratio": null,
+      "raw": "107",
+      "tex": "107",
+      "word": "one hundred seven"
+    },
+    "walk_failures": {
+      "auxiliary": false,
+      "key": "walk_failures",
+      "note": "Grid classes whose coordinate colouring fails",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    }
+  }
+}

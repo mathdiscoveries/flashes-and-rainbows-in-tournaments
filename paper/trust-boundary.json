@@ -1,0 +1,1247 @@
+{
+  "schema_version": 2,
+  "paper_title": "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9",
+  "human_referee_status": "unrefereed",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "TournamentEdgeColor",
+    "root_module": "TournamentEdgeColor",
+    "verify_file": "TournamentEdgeColor/Verify.lean",
+    "axioms_out": "TournamentEdgeColor/axioms.out",
+    "receipt_json": "TournamentEdgeColor/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "TournamentEdgeColor.lean": "2ab0c0dce0115ec28964535856c0692082eece8de1b2169cb29ddde4e5b49dac",
+      "TournamentEdgeColor/Bad24_1.lean": "6af10e05d18c10e8bb1992c0b192bd8dc552a50dad0a64d0c1b571ebee52b80f",
+      "TournamentEdgeColor/Bad24_2.lean": "63127d598bf3618a4ad0ad92840075e0e16e9555f88907ebf4d06feb3b0bde1e",
+      "TournamentEdgeColor/Bad24_3.lean": "11716d9e48fd36b89505adcc205114ac177615e3b5560458125bbdcf73d2ceff",
+      "TournamentEdgeColor/Bad24_4.lean": "31910c61e19820d727c80b3bb455b8ca6435b37c30ab7d65f08895b7eb3f0538",
+      "TournamentEdgeColor/Bad33P_01.lean": "9a452f85d6a0c248450ad930b8d5988bb1a21232b0c6e8759de2b79422f22e38",
+      "TournamentEdgeColor/Bad33P_02.lean": "5514f349b218a0a1a64c7fad8ed4055c4c94702e579d5833e3f214f3a749b11b",
+      "TournamentEdgeColor/Bad33P_03.lean": "0426b24a81510461476f4062e205505d25bec84a66bec8ff0b0dda8b9a6d4d92",
+      "TournamentEdgeColor/Bad33P_04.lean": "5cc6a9accb50c2bd3e76f7a3304bf228a083f664f4526f082628bbe169d2eb30",
+      "TournamentEdgeColor/Bad33P_05.lean": "7e6a56bd1894aad58773ea9de4521172d6bfea5a889a1c6472e87336c4dab694",
+      "TournamentEdgeColor/Bad33P_06.lean": "8249648290898d97617be3ba574a30dd93aec5830673b16a929172f17dd7d46e",
+      "TournamentEdgeColor/Bad33P_07.lean": "36acec567d1f94c54859c08c646c6347dd9c5974c17945bb49b0972ff4053e75",
+      "TournamentEdgeColor/Bad33P_08.lean": "ca95c8379f138b2f6cd7ae71d1f3063573662099f067ec9cc7a39b4a1518f517",
+      "TournamentEdgeColor/Bad33P_09.lean": "3167aeae808e9aa6fd9712c75d41cfd9b6cd290aadeac07e2475856cc759e1a8",
+      "TournamentEdgeColor/Bad33P_10.lean": "a4174766ab274802a87ad021057b809a65f3d252b74f26d431939f9292d4b8c4",
+      "TournamentEdgeColor/Bad33P_11.lean": "f24d6835a780dbbbac76ef2fa8268f3c8f8050133662b8f78326d19c585f20e3",
+      "TournamentEdgeColor/Bad33P_12.lean": "faf1b6ed5a701dc58788a14fd1132e820fa09fe52b259a60bbc415e76910e71e",
+      "TournamentEdgeColor/Bad33P_13.lean": "05ec130c9815d15b7346ed8fea78c1e0c88f81f18ad93470820ab2ff053c7c06",
+      "TournamentEdgeColor/Bad33P_14.lean": "c5102d299ffa053bb4b01b04b5340557e976b90a7ac7fcc76411d56191f1ffd9",
+      "TournamentEdgeColor/Bad33P_15.lean": "6568d37555ac2c33911fac60245be5e88a3c1f4f057122da40835ecb84b44336",
+      "TournamentEdgeColor/Bad33P_16.lean": "a8d0a4b03d5433b484c442036d1c91c211fb4cac245d0b34e2f6903c0dcbcf1c",
+      "TournamentEdgeColor/Bad33W.lean": "9a90df6161e4275ab24d48c09ddb9afe1d64cef366de1860d40e629eae4c8ba4",
+      "TournamentEdgeColor/Class23.lean": "364ff38ad7facdcd3537e31ba7ba9373dc98826b0628347dac3ae080d1eb46b6",
+      "TournamentEdgeColor/Class24.lean": "d340f3b781eaf4de105defbc3e03d94dd651dd8f39b63aa2bae6d4232a7dee9c",
+      "TournamentEdgeColor/Class33.lean": "c8d93e6ac151dc1617320160acece0917d7031751d3e4d56146fdf4255cceb27",
+      "TournamentEdgeColor/Defs.lean": "9af94b159ddd6c010b3f291ada63c27a706a88a09dba4f90fb63768d260f2e29",
+      "TournamentEdgeColor/Ext24_1.lean": "72121cda61b455c092882360457f1c6493532ad4aba9e0c3ac92a210a96b8ee4",
+      "TournamentEdgeColor/Ext24_2.lean": "e18da0ae4c0655db31c9ae0c47f857a0877d19c77e09a8986a06deac5cada98f",
+      "TournamentEdgeColor/Ext24_3.lean": "b5a96b699c1808e811cf6e822d2387aba4309fb78734a299cf35d77c79977237",
+      "TournamentEdgeColor/Ext24_4.lean": "60ad0a8100d379da865ada52a6a64f794ecbd21e57fb0a3e84d467f6ca9a9abf",
+      "TournamentEdgeColor/Ext24_5.lean": "cba3fca6ca6c8cfd2b7c0025eccc43b669dceab27f064e8c168c608418c70182",
+      "TournamentEdgeColor/Ext24_6.lean": "8e0c1c8ea674ec0f2dc20583ca9fd8d99539ec2dc23f0f91e815c99682b0b416",
+      "TournamentEdgeColor/Ext33_01.lean": "8da5a94a10f5a9fc872027355a1a0742aca494eb9a65f497e00a81c997924409",
+      "TournamentEdgeColor/Ext33_02.lean": "d638a625f5800553fe2834eda991c06fb3aa208e6476064157e44e3799a2460c",
+      "TournamentEdgeColor/Ext33_03.lean": "27afa0f27ecc7f1b9737aa902352843ab21854b5ac800dc5797802314ae211a6",
+      "TournamentEdgeColor/Ext33_04.lean": "c4f1c02804be45e7cde47f76ec0ac436bd23f58484404c853ea248a369fa84f8",
+      "TournamentEdgeColor/Ext33_05.lean": "8ff67dae02f18411eb0da30358b38f760c889e394d828f2f57b90a0b9a81d141",
+      "TournamentEdgeColor/Ext33_06.lean": "9920f4e1f6287f19ad261d9f1768169b1f6e1eb46e373e4b3f47000faa9fb279",
+      "TournamentEdgeColor/Ext33_07.lean": "6fc2ad8e6c41a70491f84bc7f8ee2214330f3c958fa5aaa23b3a9484281c9746",
+      "TournamentEdgeColor/Ext33_08.lean": "ecefdc8415118146206efbe31244bb2ffe16eb105a8e884424b0e87d270cc2c9",
+      "TournamentEdgeColor/Ext33_09.lean": "fbd86f3a29a5381b7547713a9bea52d3925214a1864ad94428f0379df443be06",
+      "TournamentEdgeColor/Ext33_10.lean": "bad5ffde2e1c4e09d02235bef2eabe76fbb640a6643d9782dfb49da2f4ef52d2",
+      "TournamentEdgeColor/Ext33_11.lean": "3402dbd3d3e260e09f622d0ba83625d45f6b4bacf056367c222bf08c646cecc5",
+      "TournamentEdgeColor/Ext33_12.lean": "55c73d435f27181897ab2a63e1250aaac11bcb43317f787a396514d1beb6d34b",
+      "TournamentEdgeColor/Ext33_13.lean": "445427b00f790779f0454f90e3fbe92fcc5596d3cbcd8c889a467b21f49fbc43",
+      "TournamentEdgeColor/Ext33_14.lean": "0845f8a7cfae1202c964952713732e2893bc40889528e7e2023f9e81e05a43b4",
+      "TournamentEdgeColor/Ext33_15.lean": "bd0227a3dd85cd5e7c91cbae056b772a4e9d2aa9315015d949a9e5c35e16cefa",
+      "TournamentEdgeColor/Ext33_16.lean": "a2bbfeb3bdf0684d9f85c35846dda4abcf91438992f2c6c78c9e9eea1abc126f",
+      "TournamentEdgeColor/Ext33_17.lean": "88130f5e575a9d4adc7f7e14e16b78a271244909f825f04563bbdba0f2c84029",
+      "TournamentEdgeColor/Ext33_18.lean": "6484d0524f7513479de6d2938859ba1ddd79cf6ab069b0795c9558d5c99be32b",
+      "TournamentEdgeColor/Ext33_19.lean": "1942b7ef255454cbb5b2c0fe95b6eb9c673aa42180dbcd9f5dcd1185fdfec392",
+      "TournamentEdgeColor/Ext33_20.lean": "f64a8cab3fb643f3b97e904705fd3d116b5026ffff4e5d5172d4f421580f78cb",
+      "TournamentEdgeColor/Ext33_21.lean": "3360e85c3d2339499273c17bbd6d91d7a218d590129ba509110f2b81ac690a34",
+      "TournamentEdgeColor/Ext33_22.lean": "a2bf65f318268d75d9cd7bdcfff8b30a827cb77a675cb1ab8a80e014f5a457ad",
+      "TournamentEdgeColor/Ext33_23.lean": "9de423638557389d32c376d5fbcf2ad1debb4244a808a0ec1625bcdba54910fe",
+      "TournamentEdgeColor/Ext33_24.lean": "7529a911a6e075bc7be67c9c837da92b49e58f800578523955970577836a0bf1",
+      "TournamentEdgeColor/GridLowerBound.lean": "519f55c350f97e73213eda59d1223af6aa3e9f089284d8e74e085ceb4afa8096",
+      "TournamentEdgeColor/MaxLean.lean": "9f3eca00c69dbdabcf692c3a2f2445e19dd1a123d17c822749bddb965750fdc3",
+      "TournamentEdgeColor/MaxLeanCore.lean": "08f8cacca6d5534ff063a0f0f4ac60ac51e68f723f9ad3f720f9dffdad46abba",
+      "TournamentEdgeColor/NonIsoCheck.lean": "d6e0f515ad3fa8b2b363e43326a7e58826c1b5907753eb43bb3418d40416994f",
+      "TournamentEdgeColor/Obs24.lean": "592e5d553642e1e06014b07bacbdc7376d7bb437eb5915d21038c9bb4f6c355c",
+      "TournamentEdgeColor/Obs33.lean": "0d2877f458edca0d4e0da7cdd6efa5f3570372632573d96b480c7cde547b8324",
+      "TournamentEdgeColor/SATCert.lean": "2d8ad1941fd51864be0d01a818fcbbda905e86bb5a84471341f94bfa5514e948",
+      "TournamentEdgeColor/Witnesses.lean": "edacc9685b29a7d0c91ab66533352df53bbe8459899c70395681293fcad38f90"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "d228eb6edb52e4c0f2b37612d880c58d21c9667a6373f628d1a42a776a6c116b",
+      "lakefile_stanzas": "33c3f7e5f1b2aa7104cf62b1ab82f18fd650ab36bb804fa8bd2714d844cf7c64"
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "TournamentEdgeColor.AvoidsPath",
+      "role": "core",
+      "prose_ref": "Section 2 (path-good colouring avoiding flash and rainbow)",
+      "note": "Avoidance predicate for paths (Conj. 5.3)"
+    },
+    {
+      "name": "TournamentEdgeColor.AvoidsWalk",
+      "role": "core",
+      "prose_ref": "Section 2 (walk-good colouring avoiding flash and rainbow)",
+      "note": "Avoidance predicate for walks (Conj. 1.7)"
+    },
+    {
+      "name": "TournamentEdgeColor.ColorReductionHolds",
+      "role": "core",
+      "prose_ref": "Section 1 (Colour-Reduction property at (l, k))",
+      "note": "Colour-Reduction predicate (Conj. 1)"
+    },
+    {
+      "name": "TournamentEdgeColor.DirPath",
+      "role": "core",
+      "prose_ref": "Section 2 (directed path of length m with injective vertices)",
+      "note": "Directed path with pairwise distinct vertices"
+    },
+    {
+      "name": "TournamentEdgeColor.DirWalk",
+      "role": "core",
+      "prose_ref": "Section 2 (directed walk of length m with m+1 vertices)",
+      "note": "Directed walk allowing vertex repetition"
+    },
+    {
+      "name": "TournamentEdgeColor.HasMonoWalk",
+      "role": "core",
+      "prose_ref": "Section 2 (monochromatic directed walk of length l)",
+      "note": "Monochromatic k-walk (flash)"
+    },
+    {
+      "name": "TournamentEdgeColor.HasRainbowWalk",
+      "role": "core",
+      "prose_ref": "Section 2 (rainbow directed walk of length k)",
+      "note": "Rainbow l-walk (distinct arc colours)"
+    },
+    {
+      "name": "TournamentEdgeColor.IsGridEmbedding",
+      "role": "core",
+      "prose_ref": "Section 1 (injective map into [l]^d increasing >= 1 coordinate per arc)",
+      "note": "Grid embedding into [k]^d"
+    },
+    {
+      "name": "TournamentEdgeColor.Tournament",
+      "role": "core",
+      "prose_ref": "Section 2 (complete, irreflexive, asymmetric directed graph on Fin n)",
+      "note": "Tournament structure on n vertices"
+    },
+    {
+      "name": "TournamentEdgeColor.t_path",
+      "role": "core",
+      "prose_ref": "Section 2 (path threshold function t_path)",
+      "note": "Supremum order of path-good tournaments"
+    },
+    {
+      "name": "TournamentEdgeColor.t_walk",
+      "role": "core",
+      "prose_ref": "Section 2 (walk threshold function t_walk)",
+      "note": "Supremum order of walk-good tournaments"
+    },
+    {
+      "name": "TournamentEdgeColor.CNF",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration CNF in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.Clause",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration Clause in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.ClauseStatus",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration ClauseStatus in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.Eval",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration Eval in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.ExistsAvoidingPath",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration ExistsAvoidingPath in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.ExistsAvoidingWalk",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration ExistsAvoidingWalk in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.GridPoint",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration GridPoint in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.HasGridEmbedding",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration HasGridEmbedding in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.HasMonoPath",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration HasMonoPath in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.HasRainbowPath",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration HasRainbowPath in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.IsExactPathThreshold",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration IsExactPathThreshold in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.IsExactWalkThreshold",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration IsExactWalkThreshold in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.Lit",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration Lit in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.Lit.negate",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration negate in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.PassResult",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration PassResult in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.Satisfies",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration Satisfies in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.SatisfiesClause",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration SatisfiesClause in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.TourneyVar",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration TourneyVar in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.adjNotSameLits",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration adjNotSameLits in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.arcLit",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration arcLit in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.checkRUPProof",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration checkRUPProof in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.classifyClause",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration classifyClause in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.cube33A",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration cube33A in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.cube33B",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration cube33B in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.cube33Base",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration cube33Base in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.cube33C",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration cube33C in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.distinctSeqs",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration distinctSeqs in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.edgeCodes",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration edgeCodes in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.evalLit",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration evalLit in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.hasContradiction",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration hasContradiction in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.isRUP",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration isRUP in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.monoPathClause",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration monoPathClause in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.noMonoPathClauses",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration noMonoPathClauses in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.noRainbowPathClauses",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration noRainbowPathClauses in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.notArcLit",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration notArcLit in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.notSameLit",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration notSameLit in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.pairCode",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration pairCode in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.pairSameLits",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration pairSameLits in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.pathArcNegLits",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration pathArcNegLits in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.pathEdges",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration pathEdges in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.rainbowPathClause",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration rainbowPathClause in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.rupLoop",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration rupLoop in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.rupPassGo",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration rupPassGo in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.sameLit",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration sameLit in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.tourneyPathCNF",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration tourneyPathCNF in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.tourneyPathCNF_TT4",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration tourneyPathCNF_TT4 in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.transClauses",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration transClauses in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.tt4Clauses",
+      "role": "supporting_index",
+      "prose_ref": "",
+      "note": "Supporting Lean declaration tt4Clauses in semantic closure"
+    },
+    {
+      "name": "TournamentEdgeColor.IsGridTournament",
+      "role": "core",
+      "prose_ref": "Section 1 (grid tournament on l^d vertices)",
+      "note": "Tournament of order l^d admitting a grid embedding into [l]^d"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.TourneyIso",
+      "role": "core",
+      "prose_ref": "Section 4.2 (tournament isomorphism on Fin n)",
+      "note": "Existence of a vertex bijection preserving directed arcs"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.tourneySetoid",
+      "role": "supporting_index",
+      "prose_ref": "Section 4.2 (isomorphism equivalence relation)",
+      "note": "Setoid on Tournament n induced by TourneyIso"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.TourneyClass",
+      "role": "core",
+      "prose_ref": "Section 4.2 (isomorphism classes of n-vertex tournaments)",
+      "note": "Quotient of Tournament n by tourneySetoid n"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.WalkGood",
+      "role": "core",
+      "prose_ref": "Section 2 ((l,k)-walk-good tournament)",
+      "note": "Existence of a colouring avoiding l-flashes and k-rainbows"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.ClassPred",
+      "role": "supporting_index",
+      "prose_ref": "Section 4.2 (well-defined class predicate)",
+      "note": "Quotient lift of WalkGood to TourneyClass n"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.walkGoodClassCount",
+      "role": "core",
+      "prose_ref": "Section 4.2 (exact count of walk-good isomorphism classes)",
+      "note": "Nat.card of the subtype of walk-good classes in TourneyClass n"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.tourneyIso_equiv",
+      "role": "supporting",
+      "prose_ref": "Section 2 (tournament isomorphism)",
+      "note": "Underlying vertex equivalence of a tournament isomorphism"
+    },
+    {
+      "name": "TournamentEdgeColor.MaxLean.walkGood_iff_of_iso",
+      "role": "supporting",
+      "prose_ref": "Section 2 (invariance under isomorphism)",
+      "note": "WalkGood invariance under tournament isomorphism"
+    }
+  ],
+  "sanity_witnesses": [],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_t_2_4",
+      "decl": "TournamentEdgeColor.MaxLean.thm_t_2_4_unconditional",
+      "applicability": "unconditional",
+      "assumptions_plain": "Unconditional closed theorem settling t_walk(2, 4) = t_path(2, 4) = 8 inside the pure Lean 4.35 kernel (zero external SAT/RUP hypotheses).",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_t_3_3",
+      "decl": "TournamentEdgeColor.MaxLean.thm_t_3_3_unconditional",
+      "applicability": "unconditional",
+      "assumptions_plain": "Unconditional closed theorem settling t_walk(3, 3) = t_path(3, 3) = 9 inside the pure Lean 4.35 kernel (zero external SAT/RUP hypotheses).",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_grid_lower",
+      "decl": "TournamentEdgeColor.lexGrid_lower_bound",
+      "applicability": "instantiable",
+      "assumptions_plain": "Any natural numbers k >= 1 and l >= 1 (matching l_paper >= 1, k_paper >= 1). Proved unconditionally via lexGrid k (l - 1).",
+      "witness_status": "pending_replay",
+      "witness_decl": "TournamentEdgeColor.Witnesses.lexGrid_lower_bound_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_cr_grid",
+      "decl": "TournamentEdgeColor.bounded_palette_iff_gridEmbedding",
+      "applicability": "instantiable",
+      "assumptions_plain": "Any natural numbers n, k >= 1, d >= 1 and any n-vertex tournament T. Proved unconditionally via longest-incoming-walk height map.",
+      "witness_status": "pending_replay",
+      "witness_decl": "TournamentEdgeColor.Witnesses.bounded_palette_iff_gridEmbedding_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_cr_implies",
+      "decl": "TournamentEdgeColor.cr_implies_conj_1_7",
+      "applicability": "constraint_on_hypothetical",
+      "assumptions_plain": "Any natural numbers k >= 1, l >= 2 satisfying ColorReductionHolds k l (conditional on the open Colour-Reduction property at (k, l); known to hold for (2,3), (2,4), (3,3)).",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "ordinary_type",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_grid_classification",
+      "decl": "TournamentEdgeColor.MaxLean.prop_grid_classification_unconditional",
+      "applicability": "unconditional",
+      "assumptions_plain": "Unconditional closed conjunction settling walk-good = grid-embeddable, exact class counts, and extremal characterizations (43 and 107 classes) for (2, 3), (2, 4), and (3, 3) in pure-kernel Lean 4.35.",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_small_k2",
+      "decl": "TournamentEdgeColor.exact_k_2",
+      "applicability": "instantiable",
+      "assumptions_plain": "Any natural number k >= 1 (matching l_paper >= 1). Proved unconditionally via Redei Hamiltonian path theorem.",
+      "witness_status": "pending_replay",
+      "witness_decl": "TournamentEdgeColor.Witnesses.exact_k_2_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_small_23",
+      "decl": "TournamentEdgeColor.exact_2_3",
+      "applicability": "unconditional",
+      "assumptions_plain": "Unconditional closed theorem settling t_walk(2,3) = t_path(2,3) = 4 inside the pure Lean 4 kernel.",
+      "witness_status": "n/a",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_cnf_equiv",
+      "decl": "TournamentEdgeColor.existsAvoidingPath_iff_sat_tourneyPathCNF",
+      "applicability": "instantiable",
+      "assumptions_plain": "Any natural numbers n, l and k >= 1 (matching l_paper >= 1). Both directions proved unconditionally in Lean.",
+      "witness_status": "pending_replay",
+      "witness_decl": "TournamentEdgeColor.Witnesses.existsAvoidingPath_iff_sat_tourneyPathCNF_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "TournamentEdgeColor.ColorReductionHolds",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Used with 2 <= l in cr_implies_conj_1_7 so l - 1 >= 1 (nonempty palette Fin (l - 1))",
+      "category": "scope_limitation",
+      "guard_decl": "",
+      "disposition": "ColorReductionHolds is only invoked for l >= 2 (where l - 1 >= 1); degenerate l = 1 is settled separately by exact_k_1."
+    },
+    {
+      "decl": "TournamentEdgeColor.cr_implies_conj_1_7",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Hypothesis hl : 2 <= l ensures l - 1 >= 1 with zero Nat underflow",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis hl : 2 <= l guarantees l - 1 >= 1 with zero Nat underflow."
+    },
+    {
+      "decl": "TournamentEdgeColor.cr_implies_conj_1_7",
+      "trap": "real_log_rpow",
+      "operand_key": "^ (l - 1)",
+      "guarded_obligation": "Natural-number exponentiation k ^ (l - 1) on Nat (not Real.rpow)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical match on caret operator in Nat exponentiation k ^ (l - 1); no real-valued rpow or log used."
+    },
+    {
+      "decl": "TournamentEdgeColor.lexGrid_lower_bound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Hypothesis hl : 1 <= l ensures l - 1 >= 0 and (l - 1) + 1 = l",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit hypothesis hl : 1 <= l ensures exact non-underflowing exponent l - 1."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.instDecidableRelCodeToTourney",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelCodeToTourney",
+      "guarded_obligation": "Decidable adjacency instance for bit-packed codeToTourney",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Computational decidability instance for bit-packed tournament codes; does not alter any theorem statement."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.walkGoodClassCount",
+      "trap": "nat_div",
+      "operand_key": "/ /",
+      "guarded_obligation": "Subtype delimiter // in { c : TourneyClass n // ClassPred ... } (not integer division)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false-positive on the subtype syntax delimiter //; no natural-number division occurs."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.walkGoodClassCount",
+      "trap": "nat_div",
+      "operand_key": "/ ClassPred",
+      "guarded_obligation": "Subtype delimiter // in { c : TourneyClass n // ClassPred ... } (not integer division)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false-positive on the subtype syntax delimiter //; no natural-number division occurs."
+    },
+    {
+      "decl": "TournamentEdgeColor.ColorReductionHolds",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "Used with 2 <= l in cr_implies_conj_1_7 (and concrete l = 3, 4) so l - 1 >= 1 (nonempty palette Fin (l - 1))",
+      "category": "scope_limitation",
+      "guard_decl": "",
+      "disposition": "ColorReductionHolds is only invoked for l >= 2 (where l - 1 >= 1); degenerate l = 1 is settled separately by exact_k_1."
+    },
+    {
+      "decl": "TournamentEdgeColor.ColorReductionHolds",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "Used with 2 <= l in cr_implies_conj_1_7 (and concrete l = 3, 4) so l - 1 >= 1 (nonempty palette Fin (l - 1))",
+      "category": "scope_limitation",
+      "guard_decl": "",
+      "disposition": "ColorReductionHolds is only invoked for l >= 2 (where l - 1 >= 1); degenerate l = 1 is settled separately by exact_k_1."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_eq_false",
+      "trap": "nat_div",
+      "operand_key": "/ 2 ^ k",
+      "guarded_obligation": "Total natural floor-division bit extraction code / 2 ^ k with 2 ^ k >= 1 (positive divisor for all k : Nat).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Total natural floor-division bit extraction code / 2 ^ k with 2 ^ k >= 1 (positive divisor for all k : Nat)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_eq_false",
+      "trap": "nat_mod",
+      "operand_key": "% 2",
+      "guarded_obligation": "Modulus 2 is positive; (code / 2 ^ k) % 2 = 0 defines bit 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Modulus 2 is positive; (code / 2 ^ k) % 2 = 0 defines bit 0."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_eq_true",
+      "trap": "nat_div",
+      "operand_key": "/ 2 ^ k",
+      "guarded_obligation": "Total natural floor-division bit extraction code / 2 ^ k with 2 ^ k >= 1 (positive divisor for all k : Nat).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Total natural floor-division bit extraction code / 2 ^ k with 2 ^ k >= 1 (positive divisor for all k : Nat)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_eq_true",
+      "trap": "nat_mod",
+      "operand_key": "% 2",
+      "guarded_obligation": "Modulus 2 is positive; (code / 2 ^ k) % 2 = 1 defines bit 1.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Modulus 2 is positive; (code / 2 ^ k) % 2 = 1 defines bit 1."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.sum_two_pow_fin",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Total natural identity over all m : Nat; 2 ^ m >= 1 for every m : Nat so 2 ^ m - 1 never truncates.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Total natural identity over all m : Nat; 2 ^ m >= 1 for every m : Nat so 2 ^ m - 1 never truncates."
+    },
+    {
+      "decl": "TournamentEdgeColor.exists_hamiltonian_path",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premise 1 <= n guards n - 1 (no truncation).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise 1 <= n guards n - 1 (no truncation)."
+    },
+    {
+      "decl": "TournamentEdgeColor.exists_outdeg_ge",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premise hn : 1 <= n guards n - 1 (no truncation).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 1 <= n guards n - 1 (no truncation)."
+    },
+    {
+      "decl": "TournamentEdgeColor.exists_transitive_subtournament",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Total for all m : Nat (at m = 0, 2 ^ 0 = 1 and Fin 0 is empty; for m >= 1, m - 1 is exact).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Total for all m : Nat (at m = 0, 2 ^ 0 = 1 and Fin 0 is empty; for m >= 1, m - 1 is exact)."
+    },
+    {
+      "decl": "TournamentEdgeColor.length_pathEdges",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Total list-length identity on Nat: empty list has 0 edges (0 - 1 = 0) and nonempty list of length L >= 1 has L - 1 edges.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Total list-length identity on Nat: empty list has 0 edges (0 - 1 = 0) and nonempty list of length L >= 1 has L - 1 edges."
+    },
+    {
+      "decl": "TournamentEdgeColor.lexGrid_lower_bound_path",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premise hl : 1 <= l guards l - 1 (no truncation).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hl : 1 <= l guards l - 1 (no truncation)."
+    },
+    {
+      "decl": "TournamentEdgeColor.pairCode_div_mod",
+      "trap": "nat_div",
+      "operand_key": "/ n",
+      "guarded_obligation": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so Euclidean division by n is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so Euclidean division by n is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.pairCode_div_mod",
+      "trap": "nat_mod",
+      "operand_key": "% n",
+      "guarded_obligation": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so modulus n is positive.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so modulus n is positive."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_extCode_ge",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_extCode_ge",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_extCode_lt",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitAt_extCode_lt",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: one of n, n - 1 is even so division by 2 is exact, and 0 * (0 - 1) / 2 = 0 cleanly at n = 0."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitEdge_extCode_left",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2 with hv : v < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2 with hv : v < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitEdge_extCode_left",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2 with hv : v < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2 with hv : v < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitEdge_extCode_right",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2 with hu : u < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2 with hu : u < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.bitEdge_extCode_right",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2 with hu : u < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2 with hu : u < n (so n >= 1): one of n, n - 1 is even so division by 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkAllPairs_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit index m * (m - 1) / 2 for vertex indices n and base + b (a < b implies base + b >= 1): exact natural division since consecutive integers have even product.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index m * (m - 1) / 2 for vertex indices n and base + b (a < b implies base + b >= 1): exact natural division since consecutive integers have even product."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkAllPairs_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit index m * (m - 1) / 2 for vertex indices n and base + b (a < b implies base + b >= 1): exact natural division since consecutive integers have even product.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index m * (m - 1) / 2 for vertex indices n and base + b (a < b implies base + b >= 1): exact natural division since consecutive integers have even product."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkEdgeExt_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkEdgeExt_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkEmbed_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkEmbed_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkGridPairsFrom_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit index (j + r) * ((j + r) - 1) / 2: exact natural division since consecutive integers have even product (0 at 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index (j + r) * ((j + r) - 1) / 2: exact natural division since consecutive integers have even product (0 at 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkGridPairsFrom_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit index (j + r) * ((j + r) - 1) / 2: exact natural division since consecutive integers have even product (0 at 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index (j + r) * ((j + r) - 1) / 2: exact natural division since consecutive integers have even product (0 at 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkGridPairs_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit index (base + b) * ((base + b) - 1) / 2 with a < b (so base + b >= 1): exact natural division since consecutive integers have even product.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index (base + b) * ((base + b) - 1) / 2 with a < b (so base + b >= 1): exact natural division since consecutive integers have even product."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkGridPairs_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit index (base + b) * ((base + b) - 1) / 2 with a < b (so base + b >= 1): exact natural division since consecutive integers have even product.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index (base + b) * ((base + b) - 1) / 2 with a < b (so base + b >= 1): exact natural division since consecutive integers have even product."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkPairsFrom_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit index in checkPairsFrom_sound: exact natural division since m * (m - 1) is even for all m : Nat (0 at 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index in checkPairsFrom_sound: exact natural division since m * (m - 1) is even for all m : Nat (0 at 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.checkPairsFrom_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit index in checkPairsFrom_sound: exact natural division since m * (m - 1) is even for all m : Nat (0 at 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit index in checkPairsFrom_sound: exact natural division since m * (m - 1) is even for all m : Nat (0 at 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.extCert_sound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.extCert_sound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.extCert_sound_aux",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.extCert_sound_aux",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.pathGood_step",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.pathGood_step",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.tourney_extend_decomp",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.tourney_extend_decomp",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.walkGood_not_of_embed",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.MaxLean.walkGood_not_of_embed",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1).",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Triangular bit-width n * (n - 1) / 2: exact natural division since n * (n - 1) is even for all n : Nat (0 at n = 0, 1)."
+    },
+    {
+      "decl": "TournamentEdgeColor.existsAvoidingPath_iff_fin_edges",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.existsAvoidingPath_iff_fin_edges",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.existsAvoidingWalk_iff_fin_edges",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.existsAvoidingWalk_iff_fin_edges",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.exists_fin_edges_recoloring",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.exists_fin_edges_recoloring",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premise hn : 2 <= n implies n - 1 >= 1 and n * (n - 1) is even, so n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.triIdx_lt",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "Explicit premises hab : a < b and hbn : b < n imply n >= 2, so n - 1 >= 1 and n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premises hab : a < b and hbn : b < n imply n >= 2, so n - 1 >= 1 and n * (n - 1) / 2 is exact."
+    },
+    {
+      "decl": "TournamentEdgeColor.triIdx_lt",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "Explicit premises hab : a < b and hbn : b < n imply n >= 2, so n - 1 >= 1 and n * (n - 1) / 2 is exact.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Explicit premises hab : a < b and hbn : b < n imply n >= 2, so n - 1 >= 1 and n * (n - 1) / 2 is exact."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_t_2_4",
+      "tex_label": "thm:t-2-4",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Thm. 1: Exact threshold t_walk(2, 4) = t_path(2, 4) = 8",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.MaxLean.thm_t_2_4_unconditional",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-kernel Lean 4.35 + Mathlib (standard axioms only); zero external SAT/RUP hypotheses.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_t_3_3",
+      "tex_label": "thm:t-3-3",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Thm. 2: Exact threshold t_walk(3, 3) = t_path(3, 3) = 9",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.MaxLean.thm_t_3_3_unconditional",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-kernel Lean 4.35 + Mathlib (standard axioms only); zero external SAT/RUP hypotheses.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_grid_lower",
+      "tex_label": "thm:grid-lower",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Thm. 3: General lexicographic grid witness: for all l, k >= 1 there exists an (l, k)-walk-good (hence path-good) tournament on l^(k-1) vertices",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.lexGrid_lower_bound",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 + Mathlib pure kernel (standard axioms only) + Box 1 definitions for all l >= 1, k >= 1.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_cr_grid",
+      "tex_label": "thm:cr-grid",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Thm. 4: d-colouring avoiding l-flashes and (d+1)-rainbows (walks) if and only if grid embedding in [l]^d (for all l, d >= 1)",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.bounded_palette_iff_gridEmbedding",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 + Mathlib pure kernel (standard axioms only) + Box 1 definitions for all l >= 1, d >= 1.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_cr_implies",
+      "tex_label": "cor:cr-implies",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "Cor. 1: Colour Reduction at (l, k) implies t_walk(l, k) = l^(k-1) (for all l >= 1, k >= 2)",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.cr_implies_conj_1_7",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 + Mathlib pure kernel; conditional on ColorReductionHolds at (l, k).",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_grid_classification",
+      "tex_label": "prop:grid-classification",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Prop. 1: Exhaustive walk-good = grid-embeddable classification for (2,3), (2,4), (3,3) (43 and 107 extremal classes)",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.MaxLean.prop_grid_classification_unconditional",
+      "partial_lean_decl": "",
+      "assumptions": "Pure-kernel Lean 4.35 + Mathlib (standard axioms only): explicit grid embeddings, 3-round WL non-isomorphism, and quotient bijection for (2,3), (2,4), (3,3).",
+      "artifact_ids": []
+    },
+    {
+      "id": "conj_cr",
+      "tex_label": "conj:cr",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "Conj. 1: Colour-Reduction Conjecture (every (l,k)-walk-good tournament admits a (k-1)-colouring)",
+      "tier": "open",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "Explicitly unsettled conjecture beyond (2,3), (2,4), (3,3) (excluded from proved denominators).",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_small_k2",
+      "tex_label": "prop:small-k2",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Prop. 2: Exact k = 2 law t_walk(l, 2) = t_path(l, 2) = l for all l >= 1",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.exact_k_2",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 + Mathlib pure kernel via Redei Hamiltonian path theorem.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_small_23",
+      "tex_label": "prop:small-23",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Prop. 3: Exact (2, 3) law t_walk(2, 3) = t_path(2, 3) = 4",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.exact_2_3",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 + Mathlib pure kernel (5-vertex Hamiltonian-path contradiction).",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_cnf_equiv",
+      "tex_label": "prop:cnf-equiv",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Prop. 4: Exact two-way equisatisfiability of palette-free tourneyPathCNF(n, l, k) for l >= 1",
+      "tier": "lean_kernel",
+      "lean_decl": "TournamentEdgeColor.existsAvoidingPath_iff_sat_tourneyPathCNF",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 + Mathlib pure kernel (both directions proved unconditionally).",
+      "artifact_ids": []
+    }
+  ]
+}
