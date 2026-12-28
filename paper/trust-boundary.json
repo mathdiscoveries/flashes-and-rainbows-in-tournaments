@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9",
+  "paper_title": "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds $t(2, 4) = 8$ and $t(3, 3) = 9$",
   "human_referee_status": "unrefereed",
   "lean": {
     "enabled": true,
@@ -71,7 +71,7 @@
       "TournamentEdgeColor/Ext33_23.lean": "9de423638557389d32c376d5fbcf2ad1debb4244a808a0ec1625bcdba54910fe",
       "TournamentEdgeColor/Ext33_24.lean": "7529a911a6e075bc7be67c9c837da92b49e58f800578523955970577836a0bf1",
       "TournamentEdgeColor/GridLowerBound.lean": "519f55c350f97e73213eda59d1223af6aa3e9f089284d8e74e085ceb4afa8096",
-      "TournamentEdgeColor/MaxLean.lean": "9f3eca00c69dbdabcf692c3a2f2445e19dd1a123d17c822749bddb965750fdc3",
+      "TournamentEdgeColor/MaxLean.lean": "0673d30b7572d252a889b6338430c0fb3b8c20a73293819ddc75b82b27fcb6a5",
       "TournamentEdgeColor/MaxLeanCore.lean": "08f8cacca6d5534ff063a0f0f4ac60ac51e68f723f9ad3f720f9dffdad46abba",
       "TournamentEdgeColor/NonIsoCheck.lean": "d6e0f515ad3fa8b2b363e43326a7e58826c1b5907753eb43bb3418d40416994f",
       "TournamentEdgeColor/Obs24.lean": "592e5d553642e1e06014b07bacbdc7376d7bb437eb5915d21038c9bb4f6c355c",
@@ -83,6 +83,1805 @@
       "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
       "lake-manifest.json": "d228eb6edb52e4c0f2b37612d880c58d21c9667a6373f628d1a42a776a6c116b",
       "lakefile_stanzas": "33c3f7e5f1b2aa7104cf62b1ab82f18fd650ab36bb804fa8bd2714d844cf7c64"
+    },
+    "closure_code_signatures": {
+      "TournamentEdgeColor.lean": {
+        "code_sha256": "ccd60fadcfb7a04f5112220f9b5beb0c2ee35fe92d1e9df0c4b04e25d7926818",
+        "code_lines": 6,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad24_1.lean": {
+        "code_sha256": "f22cddc0645c38e6113884e7bb6617caf3a59e8e72330e8e74f0c0ff6ceada46",
+        "code_lines": 4051,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad24_2.lean": {
+        "code_sha256": "db113745945cf10691ace1f588844fa5cfd5e57f007f8ad49caedcc85155a39f",
+        "code_lines": 3560,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad24_3.lean": {
+        "code_sha256": "a0638a889be4f898a70180e40353688f304fda860dabfa4c70550ee92ccf2fba",
+        "code_lines": 4092,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad24_4.lean": {
+        "code_sha256": "57dd49d09f07d03188c1280aea2b29cf0227b4257332bf5fad432439ac416a4d",
+        "code_lines": 4558,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_01.lean": {
+        "code_sha256": "f6b4f00533f0310f0e1ee59212d28467af94b21c5c1f8d4be8b1d4ffb4e797f8",
+        "code_lines": 3323,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_02.lean": {
+        "code_sha256": "3cabce3e92ccc245cea6c6e4f80633536d9f4de41cf191fd515706875e6b7fa8",
+        "code_lines": 3322,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_03.lean": {
+        "code_sha256": "07c67920da7674b580ac168a278c6726e559a153a44c1ce45a00ce7282b91c59",
+        "code_lines": 3321,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_04.lean": {
+        "code_sha256": "567b7712ff6d6b800b13c2469a6b4832269bebc0ab4e21fb44b92602d13b68b9",
+        "code_lines": 3322,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_05.lean": {
+        "code_sha256": "e957f6084e394fe1af0dfe5a91e2ff22a04af8024fa1abba2a4384179795b432",
+        "code_lines": 3322,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_06.lean": {
+        "code_sha256": "cf619f567979ae0740b73cb6c46ff925015132ad50ffa4005f3e176f5e1798d6",
+        "code_lines": 3321,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_07.lean": {
+        "code_sha256": "f2e3ffeea3dfdfbd6c044660a84f84df25cedc7b18c5c88346e8027ceea170e6",
+        "code_lines": 3320,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_08.lean": {
+        "code_sha256": "b249cec60364166ab00eafc1f6066ea4fbd4b9538f9fa00242b24f95e6d9c885",
+        "code_lines": 3320,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_09.lean": {
+        "code_sha256": "c98c0ffb2c314c05d79ac5a3b3f1020e53f2ab8288ef0694c9a7d05f4f802105",
+        "code_lines": 3321,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_10.lean": {
+        "code_sha256": "590bb67724b93012793ba8c44103a4fb3f312f372e694f60a71756a6cf8f1f20",
+        "code_lines": 3369,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_11.lean": {
+        "code_sha256": "70d59d55708358fab07c89bf871098527625faa0aed4b2a5c7e38aee709322c1",
+        "code_lines": 3328,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_12.lean": {
+        "code_sha256": "12fa8775535ac5bfd2b07f9edf10021ab0c5b8642d0294e6db1a3f8a56712f77",
+        "code_lines": 3326,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_13.lean": {
+        "code_sha256": "4a1de1446bb4ec5ceb6f850b0b5705c55d95f7a49f7f2b86538eb57d85d879fa",
+        "code_lines": 3325,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_14.lean": {
+        "code_sha256": "d4b344a781f947f4350e7bd4c7b8fa651a5ef0748fe9afd236965c67c9b1945a",
+        "code_lines": 3323,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_15.lean": {
+        "code_sha256": "727c57b0ba00bbfa96e72e40a482f6ba740e59c7fb74357c631ab037d5d5db47",
+        "code_lines": 3327,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33P_16.lean": {
+        "code_sha256": "fa66bdb7d71ea75bb1de6f6d315b91ff355692d06fed45d5fbe8f6c62a0444ab",
+        "code_lines": 3323,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Bad33W.lean": {
+        "code_sha256": "f4100292c5c1ecaea7b9ff551edabfba31f77ed1aeeaf4427869c75ada9b2739",
+        "code_lines": 2295,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Class23.lean": {
+        "code_sha256": "42f2e10af2874f98c8707dc02389e56ab9c2ad6e7bfa2a61b4fa625eb4a9b672",
+        "code_lines": 139,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            87,
+            false,
+            "decl_doc"
+          ],
+          [
+            96,
+            false,
+            "decl_doc"
+          ],
+          [
+            111,
+            false,
+            "decl_doc"
+          ],
+          [
+            115,
+            false,
+            "decl_doc"
+          ],
+          [
+            134,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Class24.lean": {
+        "code_sha256": "38dd718ca42788a5fc732776c8463241ab5059914904e9f04f87620c96cbe767",
+        "code_lines": 551,
+        "doc_slots": [
+          [
+            227,
+            false,
+            "decl_doc"
+          ],
+          [
+            231,
+            false,
+            "decl_doc"
+          ],
+          [
+            437,
+            false,
+            "decl_doc"
+          ],
+          [
+            469,
+            false,
+            "decl_doc"
+          ],
+          [
+            473,
+            false,
+            "decl_doc"
+          ],
+          [
+            477,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Class33.lean": {
+        "code_sha256": "169d71d1a54e2470416152e77077591fe5b441fb8bd76dcd59b31a24961b15fe",
+        "code_lines": 1814,
+        "doc_slots": [
+          [
+            629,
+            false,
+            "decl_doc"
+          ],
+          [
+            633,
+            false,
+            "decl_doc"
+          ],
+          [
+            1670,
+            false,
+            "decl_doc"
+          ],
+          [
+            1706,
+            false,
+            "decl_doc"
+          ],
+          [
+            1710,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Defs.lean": {
+        "code_sha256": "3c4a01d3b91a4b86b4f332a8a6355cd93014d5d18a953994193fc7b3bac0632e",
+        "code_lines": 920,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ],
+          [
+            36,
+            false,
+            "decl_doc"
+          ],
+          [
+            38,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            45,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            62,
+            false,
+            "decl_doc"
+          ],
+          [
+            67,
+            false,
+            "decl_doc"
+          ],
+          [
+            89,
+            false,
+            "decl_doc"
+          ],
+          [
+            111,
+            false,
+            "decl_doc"
+          ],
+          [
+            126,
+            false,
+            "decl_doc"
+          ],
+          [
+            143,
+            false,
+            "decl_doc"
+          ],
+          [
+            149,
+            false,
+            "decl_doc"
+          ],
+          [
+            153,
+            false,
+            "decl_doc"
+          ],
+          [
+            158,
+            false,
+            "decl_doc"
+          ],
+          [
+            168,
+            false,
+            "decl_doc"
+          ],
+          [
+            178,
+            false,
+            "decl_doc"
+          ],
+          [
+            183,
+            false,
+            "decl_doc"
+          ],
+          [
+            188,
+            false,
+            "decl_doc"
+          ],
+          [
+            202,
+            false,
+            "decl_doc"
+          ],
+          [
+            218,
+            false,
+            "decl_doc"
+          ],
+          [
+            220,
+            false,
+            "decl_doc"
+          ],
+          [
+            222,
+            false,
+            "decl_doc"
+          ],
+          [
+            224,
+            false,
+            "decl_doc"
+          ],
+          [
+            242,
+            false,
+            "decl_doc"
+          ],
+          [
+            270,
+            false,
+            "decl_doc"
+          ],
+          [
+            343,
+            false,
+            "decl_doc"
+          ],
+          [
+            355,
+            false,
+            "decl_doc"
+          ],
+          [
+            366,
+            false,
+            "decl_doc"
+          ],
+          [
+            374,
+            false,
+            "decl_doc"
+          ],
+          [
+            382,
+            false,
+            "decl_doc"
+          ],
+          [
+            405,
+            false,
+            "decl_doc"
+          ],
+          [
+            430,
+            false,
+            "decl_doc"
+          ],
+          [
+            432,
+            false,
+            "decl_doc"
+          ],
+          [
+            434,
+            false,
+            "decl_doc"
+          ],
+          [
+            436,
+            false,
+            "decl_doc"
+          ],
+          [
+            495,
+            false,
+            "decl_doc"
+          ],
+          [
+            506,
+            false,
+            "decl_doc"
+          ],
+          [
+            678,
+            false,
+            "decl_doc"
+          ],
+          [
+            680,
+            false,
+            "decl_doc"
+          ],
+          [
+            783,
+            false,
+            "decl_doc"
+          ],
+          [
+            786,
+            false,
+            "decl_doc"
+          ],
+          [
+            789,
+            false,
+            "decl_doc"
+          ],
+          [
+            835,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext24_1.lean": {
+        "code_sha256": "01c0fead398e9bd6e32fe9a6538d8fbdb57e3357c1265fc6ed9c5678f0ac8537",
+        "code_lines": 65,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext24_2.lean": {
+        "code_sha256": "5a1336d2822795160aaa6fb511a93f8bb2ba798429f17986c29bae0bc4059019",
+        "code_lines": 65,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext24_3.lean": {
+        "code_sha256": "a44f5ad482797de4d27a9ab64d4e46aa78c6929bbdd73e09d037b453d6cb63af",
+        "code_lines": 65,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext24_4.lean": {
+        "code_sha256": "d029323bff88b3cc3add040981535afa700cd3cf60f75801b3631285987b52db",
+        "code_lines": 65,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext24_5.lean": {
+        "code_sha256": "c292aa59c3d5fbd5028619b8a5ae78dabe92dc3018a0193b9b247b7d31ce8c03",
+        "code_lines": 65,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext24_6.lean": {
+        "code_sha256": "c2daaa409292b11d8ca08691df8a76ddcce0bf46390b7936aa0b74494071bc48",
+        "code_lines": 65,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_01.lean": {
+        "code_sha256": "2ad2d041839477a6159a16ad24364d2338bfd21226fdd96d6da0f7059d8a6d77",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_02.lean": {
+        "code_sha256": "1aece6a1e59ee7a1469b8a7011b435a19e176e06516bd7344757b864443ce070",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_03.lean": {
+        "code_sha256": "9d3ee7501da53b71e9037d6fca92faa00533d12bcc0fff047043c743d147d62b",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_04.lean": {
+        "code_sha256": "9e9ccc470a15f4cde30a848e7f6aa2a0d0245e482ebd73a14ab8c87b96640a2b",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_05.lean": {
+        "code_sha256": "22461a01023a8b4e2c3da95cfaa725be9e6b7774a630827aba2ec2a0466dd730",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_06.lean": {
+        "code_sha256": "812660772f3252498e3fa1d3fd078844b150a0d80758c7d0f3ee3439e9267b60",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_07.lean": {
+        "code_sha256": "780c4854ee1c82df11187ec50e32a79132daf152bdfeee959f783aa1ffda27df",
+        "code_lines": 49,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_08.lean": {
+        "code_sha256": "93b79bd767fff4362dcfcc87163c8d7b1cc2519a4f908352381c3d9fc85b54a4",
+        "code_lines": 49,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_09.lean": {
+        "code_sha256": "739d49b19f18ea8685662875890a23d97e2d34b3cefdae0841be8753c6dadb35",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_10.lean": {
+        "code_sha256": "cd88a5718784aa5f6fd3dafb0c7f8d996bc940a417eea08bab4f47690290037f",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_11.lean": {
+        "code_sha256": "69f7ece1d1b705f4b37ddb573fee51f784c8cea2a49bb556aea999133e22c987",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_12.lean": {
+        "code_sha256": "a0be97c9d5eb160c06886ccc5488280fa67632386d06a8d0d208cfd6ec3a90ae",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_13.lean": {
+        "code_sha256": "deff63651ba475125c650fdd1dcbf145d99c6be391c2b9b77fa273ff6e14f7bb",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_14.lean": {
+        "code_sha256": "f27e28a502ffcc314de1beeb5e411c3e1b0a116f2bf506b2fb9633e9c77f478d",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_15.lean": {
+        "code_sha256": "cbb2e1993033198464131abb5ccc6f20e751a18fc7450f773e0c98f519b79744",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_16.lean": {
+        "code_sha256": "0121f8cb7fba9bd3494bc921a88967bf838e2a5e3341fa08c616e8ad43305bb2",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_17.lean": {
+        "code_sha256": "46e7302506913dd390d7c6464a378343f68a14df1f845a28859771417edbf907",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_18.lean": {
+        "code_sha256": "225602c721e713bba7d870d2fbb54ed4ee5e3d48b89075c96857b2d43daa41e1",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_19.lean": {
+        "code_sha256": "2bc9559321028266e9ac3d31c821cbcf6a9283a36a3746af4c92a1ba02504591",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_20.lean": {
+        "code_sha256": "a3e622eaed6c801a4c06d79f346566417a552d6aac0b12569d3764f2e3242c5c",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_21.lean": {
+        "code_sha256": "7f6d8f9bdc22c7ab7c4771b83ae22225713071d0d960868b8ab76a3017724703",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_22.lean": {
+        "code_sha256": "71824d4bd21c898b1c31b8a4f12950352f811ca916556f1661b479e0f7edfbc5",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_23.lean": {
+        "code_sha256": "1abe901dff4a49917ba8005f539ca1c4dd43f88e1acc3e60d6f6ccb376c6443a",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Ext33_24.lean": {
+        "code_sha256": "60b7e6cbdbe505aa4bac87cffcabefcdca1f41e306e5d2a2dcd03afa759b2761",
+        "code_lines": 47,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/GridLowerBound.lean": {
+        "code_sha256": "7c191652beece5c0e8ecd5a1e8d1bed34fed76c71774de4fac75477adff56db9",
+        "code_lines": 511,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            27,
+            false,
+            "decl_doc"
+          ],
+          [
+            67,
+            false,
+            "decl_doc"
+          ],
+          [
+            85,
+            false,
+            "decl_doc"
+          ],
+          [
+            136,
+            false,
+            "decl_doc"
+          ],
+          [
+            138,
+            false,
+            "decl_doc"
+          ],
+          [
+            143,
+            false,
+            "decl_doc"
+          ],
+          [
+            147,
+            false,
+            "decl_doc"
+          ],
+          [
+            151,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "decl_doc"
+          ],
+          [
+            160,
+            false,
+            "decl_doc"
+          ],
+          [
+            164,
+            false,
+            "decl_doc"
+          ],
+          [
+            168,
+            false,
+            "decl_doc"
+          ],
+          [
+            172,
+            false,
+            "decl_doc"
+          ],
+          [
+            176,
+            false,
+            "decl_doc"
+          ],
+          [
+            180,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ],
+          [
+            274,
+            false,
+            "decl_doc"
+          ],
+          [
+            279,
+            false,
+            "decl_doc"
+          ],
+          [
+            283,
+            false,
+            "decl_doc"
+          ],
+          [
+            287,
+            false,
+            "decl_doc"
+          ],
+          [
+            299,
+            false,
+            "decl_doc"
+          ],
+          [
+            313,
+            false,
+            "decl_doc"
+          ],
+          [
+            331,
+            false,
+            "decl_doc"
+          ],
+          [
+            337,
+            false,
+            "decl_doc"
+          ],
+          [
+            343,
+            false,
+            "decl_doc"
+          ],
+          [
+            376,
+            false,
+            "decl_doc"
+          ],
+          [
+            380,
+            false,
+            "decl_doc"
+          ],
+          [
+            404,
+            false,
+            "decl_doc"
+          ],
+          [
+            438,
+            false,
+            "decl_doc"
+          ],
+          [
+            505,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/MaxLean.lean": {
+        "code_sha256": "a851dbcd795b5a2f2d2424755dc7d3fc287275d0d121b5027de6f9a4a62c7241",
+        "code_lines": 87,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            29,
+            false,
+            "decl_doc"
+          ],
+          [
+            31,
+            false,
+            "decl_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ],
+          [
+            37,
+            false,
+            "decl_doc"
+          ],
+          [
+            39,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ],
+          [
+            43,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/MaxLeanCore.lean": {
+        "code_sha256": "6227de95603ccd4b930496fd4eecf8d7d58bb0006ce1485d071a972bfcd30a27",
+        "code_lines": 1914,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            79,
+            false,
+            "decl_doc"
+          ],
+          [
+            84,
+            false,
+            "decl_doc"
+          ],
+          [
+            154,
+            false,
+            "decl_doc"
+          ],
+          [
+            205,
+            false,
+            "decl_doc"
+          ],
+          [
+            253,
+            false,
+            "decl_doc"
+          ],
+          [
+            271,
+            false,
+            "decl_doc"
+          ],
+          [
+            273,
+            false,
+            "decl_doc"
+          ],
+          [
+            274,
+            false,
+            "decl_doc"
+          ],
+          [
+            276,
+            false,
+            "decl_doc"
+          ],
+          [
+            320,
+            false,
+            "decl_doc"
+          ],
+          [
+            323,
+            false,
+            "decl_doc"
+          ],
+          [
+            350,
+            false,
+            "decl_doc"
+          ],
+          [
+            355,
+            false,
+            "decl_doc"
+          ],
+          [
+            380,
+            false,
+            "decl_doc"
+          ],
+          [
+            447,
+            false,
+            "decl_doc"
+          ],
+          [
+            482,
+            false,
+            "decl_doc"
+          ],
+          [
+            524,
+            false,
+            "decl_doc"
+          ],
+          [
+            543,
+            false,
+            "decl_doc"
+          ],
+          [
+            567,
+            false,
+            "decl_doc"
+          ],
+          [
+            599,
+            false,
+            "decl_doc"
+          ],
+          [
+            612,
+            false,
+            "decl_doc"
+          ],
+          [
+            635,
+            false,
+            "decl_doc"
+          ],
+          [
+            666,
+            false,
+            "decl_doc"
+          ],
+          [
+            702,
+            false,
+            "decl_doc"
+          ],
+          [
+            747,
+            false,
+            "decl_doc"
+          ],
+          [
+            757,
+            false,
+            "decl_doc"
+          ],
+          [
+            789,
+            false,
+            "decl_doc"
+          ],
+          [
+            841,
+            false,
+            "decl_doc"
+          ],
+          [
+            987,
+            false,
+            "decl_doc"
+          ],
+          [
+            1039,
+            false,
+            "decl_doc"
+          ],
+          [
+            1137,
+            false,
+            "decl_doc"
+          ],
+          [
+            1171,
+            false,
+            "decl_doc"
+          ],
+          [
+            1365,
+            false,
+            "decl_doc"
+          ],
+          [
+            1414,
+            false,
+            "decl_doc"
+          ],
+          [
+            1416,
+            false,
+            "decl_doc"
+          ],
+          [
+            1418,
+            false,
+            "decl_doc"
+          ],
+          [
+            1509,
+            false,
+            "decl_doc"
+          ],
+          [
+            1512,
+            false,
+            "decl_doc"
+          ],
+          [
+            1588,
+            false,
+            "decl_doc"
+          ],
+          [
+            1594,
+            false,
+            "decl_doc"
+          ],
+          [
+            1722,
+            false,
+            "decl_doc"
+          ],
+          [
+            1765,
+            false,
+            "decl_doc"
+          ],
+          [
+            1864,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/NonIsoCheck.lean": {
+        "code_sha256": "b243bb80fb7a0427fefffd60528c98e23119edcc40341646fa12792677f786c0",
+        "code_lines": 723,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ],
+          [
+            104,
+            false,
+            "decl_doc"
+          ],
+          [
+            122,
+            false,
+            "decl_doc"
+          ],
+          [
+            125,
+            false,
+            "decl_doc"
+          ],
+          [
+            166,
+            false,
+            "decl_doc"
+          ],
+          [
+            239,
+            false,
+            "decl_doc"
+          ],
+          [
+            306,
+            false,
+            "decl_doc"
+          ],
+          [
+            320,
+            false,
+            "decl_doc"
+          ],
+          [
+            353,
+            false,
+            "decl_doc"
+          ],
+          [
+            414,
+            false,
+            "decl_doc"
+          ],
+          [
+            515,
+            false,
+            "decl_doc"
+          ],
+          [
+            535,
+            false,
+            "decl_doc"
+          ],
+          [
+            611,
+            false,
+            "decl_doc"
+          ],
+          [
+            675,
+            false,
+            "decl_doc"
+          ],
+          [
+            686,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Obs24.lean": {
+        "code_sha256": "2712d2b5a2f116c4dcc2791a0d1f6bb1671d708cbf927cf10c150ec1e3f8b9ee",
+        "code_lines": 63,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Obs33.lean": {
+        "code_sha256": "183a0d687860790bff2ba45d3e7269a5a6b64379f3368f8f2ab7507ad5eae731",
+        "code_lines": 91,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/SATCert.lean": {
+        "code_sha256": "9025ef58509e0bd84c50e75bcd3637664d34c0de165ee25f9bec9a27d47f2915",
+        "code_lines": 1254,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            34,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "decl_doc"
+          ],
+          [
+            61,
+            false,
+            "decl_doc"
+          ],
+          [
+            82,
+            false,
+            "decl_doc"
+          ],
+          [
+            87,
+            false,
+            "decl_doc"
+          ],
+          [
+            148,
+            false,
+            "decl_doc"
+          ],
+          [
+            152,
+            false,
+            "decl_doc"
+          ],
+          [
+            204,
+            false,
+            "decl_doc"
+          ],
+          [
+            230,
+            false,
+            "decl_doc"
+          ],
+          [
+            232,
+            false,
+            "decl_doc"
+          ],
+          [
+            236,
+            false,
+            "decl_doc"
+          ],
+          [
+            264,
+            false,
+            "decl_doc"
+          ],
+          [
+            271,
+            false,
+            "decl_doc"
+          ],
+          [
+            299,
+            false,
+            "decl_doc"
+          ],
+          [
+            303,
+            false,
+            "decl_doc"
+          ],
+          [
+            346,
+            false,
+            "decl_doc"
+          ],
+          [
+            365,
+            false,
+            "decl_doc"
+          ],
+          [
+            367,
+            false,
+            "decl_doc"
+          ],
+          [
+            369,
+            false,
+            "decl_doc"
+          ],
+          [
+            371,
+            false,
+            "decl_doc"
+          ],
+          [
+            373,
+            false,
+            "decl_doc"
+          ],
+          [
+            384,
+            false,
+            "decl_doc"
+          ],
+          [
+            415,
+            false,
+            "decl_doc"
+          ],
+          [
+            419,
+            false,
+            "decl_doc"
+          ],
+          [
+            423,
+            false,
+            "decl_doc"
+          ],
+          [
+            427,
+            false,
+            "decl_doc"
+          ],
+          [
+            521,
+            false,
+            "decl_doc"
+          ],
+          [
+            523,
+            false,
+            "decl_doc"
+          ],
+          [
+            525,
+            false,
+            "decl_doc"
+          ],
+          [
+            527,
+            false,
+            "decl_doc"
+          ],
+          [
+            529,
+            false,
+            "decl_doc"
+          ],
+          [
+            531,
+            false,
+            "decl_doc"
+          ],
+          [
+            559,
+            false,
+            "decl_doc"
+          ],
+          [
+            602,
+            false,
+            "decl_doc"
+          ],
+          [
+            738,
+            false,
+            "decl_doc"
+          ],
+          [
+            742,
+            false,
+            "decl_doc"
+          ],
+          [
+            980,
+            false,
+            "decl_doc"
+          ],
+          [
+            984,
+            false,
+            "decl_doc"
+          ],
+          [
+            992,
+            false,
+            "decl_doc"
+          ],
+          [
+            1042,
+            false,
+            "decl_doc"
+          ],
+          [
+            1045,
+            false,
+            "decl_doc"
+          ],
+          [
+            1047,
+            false,
+            "decl_doc"
+          ],
+          [
+            1078,
+            false,
+            "decl_doc"
+          ],
+          [
+            1080,
+            false,
+            "decl_doc"
+          ],
+          [
+            1082,
+            false,
+            "decl_doc"
+          ],
+          [
+            1084,
+            false,
+            "decl_doc"
+          ],
+          [
+            1086,
+            false,
+            "decl_doc"
+          ],
+          [
+            1193,
+            false,
+            "decl_doc"
+          ],
+          [
+            1202,
+            false,
+            "decl_doc"
+          ],
+          [
+            1203,
+            false,
+            "decl_doc"
+          ],
+          [
+            1211,
+            false,
+            "decl_doc"
+          ],
+          [
+            1216,
+            false,
+            "decl_doc"
+          ],
+          [
+            1221,
+            false,
+            "decl_doc"
+          ],
+          [
+            1228,
+            false,
+            "decl_doc"
+          ],
+          [
+            1233,
+            false,
+            "decl_doc"
+          ],
+          [
+            1238,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "TournamentEdgeColor/Witnesses.lean": {
+        "code_sha256": "e8b10c649dc6ceebddfa9143d808db73282442082dd542e3bc3cf1f7b029b1e9",
+        "code_lines": 26,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
     }
   },
   "core_definitions": [
@@ -764,10 +2563,10 @@
       "decl": "TournamentEdgeColor.pairCode_div_mod",
       "trap": "nat_div",
       "operand_key": "/ n",
-      "guarded_obligation": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so Euclidean division by n is exact.",
+      "guarded_obligation": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so Euclidean division of the code u * n + v by n is defined and recovers the quotient u and the remainder v.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so Euclidean division by n is exact."
+      "disposition": "Explicit premises huv : u < v and hvn : v < n imply n >= 2 > 0, so Euclidean division of the code u * n + v by n is defined and recovers the quotient u and the remainder v."
     },
     {
       "decl": "TournamentEdgeColor.pairCode_div_mod",

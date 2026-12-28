@@ -1,4 +1,4 @@
-"""Hermetic exact computations for Draft 3 of 'Flashes and Rainbows in
+"""Hermetic exact computations for 'Flashes and Rainbows in
 Edge-Coloured Tournaments: Exact Thresholds t(2, 4) = 8 and t(3, 3) = 9'.
 
 Run from this directory: `python3 compute.py`.
@@ -300,7 +300,7 @@ def block2(e: Emitter, classes) -> dict:
                         keys.add(key)
                 good[(l_len, k_len, path, n)] = keys
 
-    # Proposition 3 cross-check: no 5-vertex tournament is (2,3)-path-good.
+    # Proposition 9 cross-check: no 5-vertex tournament is (2,3)-path-good.
     e.check('small23_path_n5', not good[(2, 3, True, 5)])
     e.check('small23_walk_n4', len(good[(2, 3, False, 4)]) == 1)
 
