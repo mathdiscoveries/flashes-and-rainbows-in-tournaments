@@ -43,6 +43,9 @@ lake env lean TournamentEdgeColor/VerifyDraft2.lean
 - **Nathan Wetzler, Marijn J. H. Heule, and Warren A. Hunt Jr.**, *"DRAT-trim: Efficient Checking and Trimming Using Expressive Clausal Proofs"* (`https://doi.org/10.1007/978-3-319-09284-3_31`, LNCS 8561, 2014, 422–429) — Historical external SAT proof checker referenced only for context; no theorem here depends on it (bibliographic metadata verified; full text not read).
 - **Luís Cruz-Filipe, Marijn J. H. Heule, Warren A. Hunt Jr., Matt Kaufmann, and Peter Schneider-Kamp**, *"Efficient Certified RAT Verification"* (`https://doi.org/10.1007/978-3-319-63046-5_14`, LNCS 10395, 2017, 220–236) — Historical certified RAT proof checker referenced only for context; no theorem here depends on it and no external proof-log artifact is pinned in this repository (bibliographic metadata verified; full text not read).
 - **Yong Kiam Tan, Marijn J. H. Heule, and Magnus O. Myreen**, *"`cake_lpr`: Verified Propagation Redundancy Checking in CakeML"* (`https://doi.org/10.1007/978-3-030-72013-1_12`, LNCS 12652, 2021, 223–241) — Historical verified LPR checker referenced only for context; no theorem here depends on it (bibliographic metadata verified; full text not read).
+- Xihe Li, Xiangxiang Liu, "Constrained Ramsey numbers for rainbow $P_5$" ([arXiv:2510.18243](https://arxiv.org/abs/2510.18243)).
+- Daniel Brosch, Bernard Lidický, Sydney Miyasaki, Diane Puges, "Lower and Upper Bounds for Small Canonical and Ordered Ramsey Numbers" ([arXiv:2511.04364](https://arxiv.org/abs/2511.04364)).
+- Tao Jiang, Dhruv Mubayi, "NOTE New Upper Bounds for a Canonical Ramsey Problem" ([doi:10.1007/s004930070037](https://doi.org/10.1007/s004930070037)).
 
 ## License
 
