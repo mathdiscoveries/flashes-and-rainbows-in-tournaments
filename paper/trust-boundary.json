@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "Flashes and Rainbows in Edge-Coloured Tournaments: Exact Thresholds $t(2, 4) = 8$ and $t(3, 3) = 9$",
+  "paper_title": "Tournament Edge-Colouring Thresholds t(2,4) = 8 & t(3,3) = 9",
   "human_referee_status": "unrefereed",
   "lean": {
     "enabled": true,
